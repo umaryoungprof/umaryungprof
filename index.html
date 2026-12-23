@@ -1,87 +1,257 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Umar Young Prof Polytechnic</title>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umar Young Prof University</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f6fb;color:#1a2340}
-header{background:#0b1f4b;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
-.logo{font-size:20px;font-weight:bold}
-.logo span{color:#f5b301}
-nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px}
-.hero{background:linear-gradient(135deg,#0b1f4b,#1450b4);color:#fff;text-align:center;padding:70px 20px}
-.hero h1{font-size:38px;margin-bottom:14px}
-.hero h1 span{color:#f5b301}
-.hero p{font-size:18px;max-width:650px;margin:0 auto 26px;line-height:1.6}
-.btn{display:inline-block;background:#f5b301;color:#0b1f4b;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}
-.btn2{background:#fff;color:#0b1f4b}
-.section{max-width:1100px;margin:0 auto;padding:50px 20px}
-.section h2{text-align:center;font-size:30px;color:#0b1f4b;margin-bottom:8px}
-.sub{text-align:center;color:#555;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.08)}
-.icon{font-size:42px;margin-bottom:12px}
-.card h3{color:#0b1f4b;margin-bottom:8px}
-.card p{color:#555;line-height:1.5;font-size:15px}
-.ai{background:#0b1f4b;color:#fff;border-radius:20px;text-align:center;padding:44px 24px}
-.ai h2{color:#f5b301}
-.ai p{max-width:600px;margin:10px auto 22px;line-height:1.6}
-footer{background:#071633;color:#ccc;text-align:center;padding:28px 20px;line-height:1.7}
-footer span{color:#f5b301}
-</style>
-</head>
-<body>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#eef3fb;color:#0b2a5b}
+.hidden{display:none!important}
+.btn{background:#ffc400;color:#001f5b;border:0;padding:14px 22px;border-radius:12px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
+.navy{background:#002766;color:#fff}
+input,select,textarea{width:100%;padding:15px;margin-bottom:13px;border:1px solid #cbd6e6;border-radius:12px;background:#fff}
+.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 3px 12px #0002}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.logo{width:130px;height:130px;margin:auto;background:#fff;border:6px solid #d4a017;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:38px}
+.logo b{font-size:11px;color:#002766}
+.loginHero{background:linear-gradient(#002766cc,#00276699),url(https://images.unsplash.com/photo-1562774053-701939374585?w=1200) center/cover;color:#fff;text-align:center;padding:35px 20px 55px;border-bottom:8px solid #ffc400;border-radius:0 0 45% 45%/0 0 35px 35px}
+.loginCard{max-width:520px;margin:-35px auto 25px;background:#fff;border-radius:25px;padding:28px;box-shadow:0 5px 20px #0003;text-align:center;position:relative}
+.loginCard .btn{width:100%;margin-top:8px}
+.outline{background:#fff;border:2px solid #002766;color:#002766}
+header{background:#002766;color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:5px solid #ffc400;position:sticky;top:0;z-index:9}
+header i{color:#ffc400}
+main{max-width:1150px;margin:auto;padding:20px 5% 90px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;background:#fff;border-radius:20px;overflow:hidden}
+.hero div{padding:28px}.hero img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:42px;line-height:1.15}
+.title{text-align:center;margin:32px 0 18px;font-size:30px}
+.lesson img{width:100%;height:150px;object-fit:cover;border-radius:12px}
+.badge{background:#d9f7df;color:#087a2e;padding:4px 10px;border-radius:15px;font-size:13px;font-weight:bold}
+.banner{background:#002766;color:#fff;border-radius:18px;padding:24px;display:flex;justify-content:space-between;align-items:center;margin-top:25px}
+.profile{background:linear-gradient(90deg,#002766ee,#00276688),url(https://images.unsplash.com/photo-1562774053-701939374585?w=1200) center/cover;color:#fff;border-radius:20px;padding:25px;display:flex;gap:20px;align-items:center}
+.avatar{width:115px;height:115px;border-radius:50%;border:5px solid #ffc400;object-fit:cover}
+.pill{background:#ffc400;color:#002766;padding:7px 14px;border-radius:20px;font-weight:bold;display:inline-block}
+.active{background:#12a150;color:#fff;padding:7px 14px;border-radius:20px;font-weight:bold;margin-left:auto}
+.stat{text-align:center}.stat b{font-size:34px;display:block}
+.bar{background:#002766;color:#fff;padding:15px 18px;border-radius:12px;margin:24px 0 14px;border-left:8px solid #ffc400}
+.quick{text-align:center;font-size:30px}.quick p{font-size:15px;font-weight:bold;margin-top:8px}
+.progress{height:16px;background:#dbe4f2;border-radius:20px;overflow:hidden}
+.progress div{height:100%;width:70%;background:#0057b8}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#002766;color:#fff;display:flex;justify-content:space-around;padding:12px;z-index:9}
+.bottom a{color:#fff;text-decoration:none;text-align:center;font-weight:bold}
+.bottom a:first-child{color:#ffc400;border-bottom:4px solid #ffc400}
+.admin{display:grid;grid-template-columns:210px 1fr;gap:16px}
+.side{background:#002766;color:#fff;border-radius:18px;padding:16px;height:fit-content}
+.side a{display:block;color:#fff;text-decoration:none;padding:13px;border-radius:10px;font-weight:bold}
+.side a:hover,.side .on{background:#ffc400;color:#002766}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+th{background:#002766;color:#fff}th,td{padding:12px;text-align:left;border-bottom:1px solid #e5eaf2}
+.chart{display:flex;align-items:end;gap:35px;height:180px;padding:20px}
+.chart div{background:#0057b8;color:#fff;width:55px;text-align:center;font-weight:bold}
+footer{background:#002766;color:#fff;text-align:center;padding:24px;border-top:6px solid #ffc400}
+footer i{color:#ffc400}
+.msg{text-align:center;margin-top:10px}
+@media(max-width:750px){.hero,.admin{grid-template-columns:1fr}.hero h1{font-size:32px}.profile{flex-wrap:wrap}}
+</style></head><body>
 
-<header>
-<div class="logo">🎓 Umar <span>Young Prof</span></div>
-<nav>
-<a href="#departments">Departments</a>
-<a href="#ai">AI Malam</a>
-<a href="#about">About</a>
-</nav>
-</header>
-
-<div class="hero">
-<h1>Welcome to <span>Umar Young Prof</span> Polytechnic</h1>
-<p>A free school for every student. Learn your courses, read your lecture notes, write your exams, and ask AI Malam any question, anytime.</p>
-<a class="btn" href="#departments">Start Learning</a>
-<a class="btn btn2" href="#ai">🤖 Ask AI Malam</a>
+<!-- 1 LOGIN -->
+<div id="loginView">
+<div class="loginHero"><div class="logo">🎓<b>UMAR YOUNG PROF<br>UNIVERSITY</b></div>
+<h1 style="margin-top:15px">Umar Young Prof University</h1>
+<p>Online University of Science and Technology</p></div>
+<div class="loginCard"><h2>Welcome Back</h2>
+<p style="margin:8px 0 18px">Sign in to access your learning portal</p>
+<form id="signinForm">
+<input id="loginEmail" type="email" placeholder="👤 Email Address or Student ID" required>
+<input id="loginPassword" type="password" placeholder="🔒 Password" required>
+<button class="btn navy">Login →</button></form>
+<button class="btn outline" onclick="show('homeView');document.getElementById('register').scrollIntoView()">👤+ Register as a Student</button>
+<p style="margin:14px">or</p>
+<a href="#" id="forgotLink">Forgot Password?</a>
+<p class="msg" id="signinMsg"></p>
+<form id="forgotForm" class="hidden"><br><input id="forgotEmail" type="email" placeholder="Your Email" required>
+<button class="btn">Send Code</button><p class="msg" id="forgotMsg"></p></form>
+<form id="resetForm" class="hidden"><input id="resetCode" placeholder="Code From Email" required>
+<input id="newPassword" type="password" placeholder="New Password" minlength="8" required>
+<button class="btn">Save Password</button><p class="msg" id="resetMsg"></p></form></div>
+<footer><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i><br>© 2026</footer>
 </div>
 
-<div class="section" id="departments">
-<h2>Our Departments</h2>
-<p class="sub">Choose your department and start learning</p>
+<!-- 2 HOME -->
+<div id="homeView" class="hidden">
+<header><div><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></div>
+<button class="btn" onclick="show('loginView')">☰ Login</button></header>
+<main>
+<div class="hero"><div><h1>Learn Today.<br>Lead Tomorrow.</h1>
+<p style="margin:16px 0;line-height:1.7">Umar Young Prof University is an online learning institution committed to knowledge, science and technology.</p>
+<a class="btn" href="#register">Apply for Admission</a>
+<a class="btn navy" href="#lessons">Explore Lessons</a></div>
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900"></div>
+
+<h2 class="title">About Our University</h2>
+<div class="grid"><div class="card"><img style="width:100%;border-radius:12px" src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"></div>
+<div class="card"><p>An online educational platform designed to make learning accessible and convenient. Our aim is to provide quality education, encourage innovation and develop useful skills.</p><br>
+<p><b>Our Vision:</b> Quality learning for a better future.</p>
+<p><b>Our Mission:</b> Accessible education and useful skills.</p><br>
+<span class="pill">Founder & Chancellor: Umar Salihu</span></div></div>
+
+<h2 class="title" id="lessons">Available Lessons</h2>
+<div class="grid" id="lessonGrid"></div>
+
+<div class="banner"><div><h2>🎓 Student Registration</h2><p>Complete the form below to register for our programmes.</p></div>
+<a class="btn" href="#register">Register Now ›</a></div>
+
+<section id="register"><h2 class="title">Register as a Student</h2>
+<form id="signupForm" class="card" style="max-width:540px;margin:auto">
+<input id="fullName" placeholder="Full Name" required>
+<input id="email" type="email" placeholder="Email" required>
+<input id="phone" placeholder="Phone Number" required>
+<select id="programme" required><option value="">Select Programme</option>
+<option>Computer Science</option><option>Mathematics</option><option>Physics</option>
+<option>Chemistry</option><option>Biology</option><option>Medicine and Surgery</option>
+<option>Nursing Science</option><option>Pharmacy</option><option>Business Administration</option>
+<option>Accounting</option><option>Economics</option>
+<option>B.Eng Electrical and Electronics Engineering</option><option>B.Eng Computer Engineering</option>
+<option>B.Eng Mechanical Engineering</option><option>B.Eng Civil Engineering</option></select>
+<input id="password" type="password" placeholder="Create Password" minlength="8" required>
+<input id="confirmPassword" type="password" placeholder="Confirm Password" minlength="8" required>
+<button class="btn" style="width:100%">Register</button><p class="msg" id="signupMsg"></p></form></section>
+
+<h2 class="title">Contact Us</h2>
+<div class="grid"><div class="card">📞 <b>Call Us</b><p>Umar Young Prof University</p></div>
+<div class="card">✉ <b>Email Us</b><p>salihuumar832@gmail.com</p></div>
+<div class="card">📍 <b>Our Location</b><p>Umar Young Prof University, Nigeria</p></div></div>
+</main><footer><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></footer>
+</div>
+
+<!-- 3 STUDENT -->
+<div id="studentView" class="hidden">
+<header><div><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></div>
+<button class="btn" onclick="logout()">☰ Logout</button></header>
+<main>
+<div class="profile"><img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400">
+<div><p>Welcome Back,</p><h1 id="studentName">Student</h1>
+<span class="pill" id="studentProgramme">Computer Science</span>
+<p id="studentId" style="margin-top:8px">Student ID: UYP2026001</p></div>
+<span class="active">● Active</span></div>
+
+<div class="grid" style="margin-top:16px">
+<div class="card stat">📖<b>6</b>My Courses</div>
+<div class="card stat">▶<b id="lessonCount">12</b>Lessons Accessed</div>
+<div class="card stat">✔<b>85%</b>Progress</div></div>
+
+<h3 class="bar">Quick Actions</h3>
 <div class="grid">
-<div class="card"><div class="icon">⚡</div><h3>Electrical Engineering</h3><p>ND and HND courses, notes and exams.</p></div>
-<div class="card"><div class="icon">💻</div><h3>Computer Science</h3><p>Programming, networking and more.</p></div>
-<div class="card"><div class="icon">⚙️</div><h3>Mechanical Engineering</h3><p>Machines, thermodynamics and design.</p></div>
-<div class="card"><div class="icon">🏗️</div><h3>Civil Engineering</h3><p>Structures, surveying and construction.</p></div>
-<div class="card"><div class="icon">💼</div><h3>Business Administration</h3><p>Management, marketing and business law.</p></div>
-<div class="card"><div class="icon">🧮</div><h3>Accountancy</h3><p>Financial accounting and auditing.</p></div>
-<div class="card"><div class="icon">📡</div><h3>Mass Communication</h3><p>Journalism, broadcasting and media.</p></div>
-<div class="card"><div class="icon">🔬</div><h3>Science Lab Technology</h3><p>Chemistry, biology and physics labs.</p></div>
-</div>
+<div class="card quick">📖<p>View Lessons</p></div>
+<div class="card quick" onclick="startQuiz()">☑<p>Take Quiz</p></div>
+<div class="card quick" onclick="alert(document.getElementById('studentName').textContent+' - Certificate')">🎓<p>My Certificate</p></div>
+<div class="card quick">👤<p>Update Profile</p></div></div>
+<div id="quizBox"></div>
+
+<h3 class="bar">My Current Lessons</h3>
+<div class="grid" id="myLessons"></div>
+
+<div class="card" style="margin-top:18px"><b>📈 Your Learning Journey</b>
+<p>Keep learning to achieve your goals.</p>
+<div class="progress"><div></div></div><p style="text-align:right">70% Complete</p></div>
+</main>
+<nav class="bottom"><a href="#">🏠<br>Home</a><a href="#myLessons">📖<br>Lessons</a>
+<a href="#" onclick="startQuiz()">🏆<br>Results</a><a href="#" onclick="logout()">⚙<br>Settings</a></nav>
 </div>
 
-<div class="section" id="ai">
-<div class="ai">
-<h2>🤖 AI Malam</h2>
-<p>Do you have a question in any course? Ask AI Malam and get a simple explanation immediately, day or night.</p>
-<a class="btn" href="#ai">Ask a Question</a>
-</div>
+<!-- 4,5,6 ADMIN -->
+<div id="adminView" class="hidden">
+<header><div><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></div>
+<div>👤 <b>Umar Salihu</b><br>Administrator</div></header>
+<main><div class="admin">
+<aside class="side">
+<a class="on" href="#adminDash">▦ Dashboard</a>
+<a href="#manageStudents">👥 Manage Students</a>
+<a href="#manageLessons">📖 Manage Lessons</a>
+<a href="#manageStudents">📊 View Results</a>
+<a href="#">🎓 Certificates</a><a href="#">⚙ Settings</a>
+<a href="#" onclick="logout()">↩ Logout</a>
+<p style="margin-top:35px;font-style:italic;line-height:1.7">Building Knowledge for a Better Future</p></aside>
+
+<div>
+<section id="adminDash"><h2>📊 Admin Dashboard</h2><br>
+<div class="grid">
+<div class="card stat">👥<b id="totalStudents">248</b>Total Students</div>
+<div class="card stat">📖<b id="totalLessons">36</b>Published Lessons</div>
+<div class="card stat">✔<b>57</b>Completed Courses</div>
+<div class="card stat">🏆<b>120</b>Certificates Issued</div></div>
+<div class="grid" style="margin-top:14px">
+<div class="card"><h3>📊 Learning Activity</h3><div class="chart">
+<div style="height:65px">65</div><div style="height:92px">92</div><div style="height:120px">120</div></div>
+<p>Oct &nbsp;&nbsp;&nbsp; Nov &nbsp;&nbsp;&nbsp; Dec</p></div>
+<div class="card"><h3>Quick Actions</h3><br>
+<a class="btn navy" href="#manageLessons">+ Add Lesson</a><br><br>
+<a class="btn" href="#manageStudents">Register Student</a><br><br>
+<a class="btn" style="background:#12a150;color:#fff" href="#manageStudents">View Results</a></div></div>
+<div class="card" style="margin-top:14px"><h3>Recent Activities</h3>
+<p>📖 New lesson added</p><p>👤 New student registered</p>
+<p>🏆 Quiz completed</p><p>🎓 Certificate issued</p></div></section>
+
+<section id="manageStudents" style="margin-top:35px"><h2>👥 Manage Students</h2><br>
+<input id="studentSearch" placeholder="🔍 Search by name or email...">
+<div style="overflow:auto"><table><tr><th>#</th><th>Full Name</th><th>Email</th><th>Programme</th><th>Status</th></tr>
+<tbody id="studentsBody"></tbody></table></div></section>
+
+<section id="manageLessons" style="margin-top:35px"><h2>📖 Manage Lessons</h2><br>
+<form id="lectureForm" class="card"><h3 class="bar" style="margin-top:0">+ Add New Lesson</h3>
+<input id="lectureTitle" placeholder="Lesson Title *" required>
+<select id="lectureProgramme" required><option value="">Select Programme *</option>
+<option>Computer Science</option><option>Mathematics</option><option>Physics</option>
+<option>Chemistry</option><option>Biology</option><option>Medicine and Surgery</option>
+<option>Nursing Science</option><option>Pharmacy</option><option>Business Administration</option>
+<option>Accounting</option><option>Economics</option>
+<option>B.Eng Electrical and Electronics Engineering</option><option>B.Eng Computer Engineering</option>
+<option>B.Eng Mechanical Engineering</option><option>B.Eng Civil Engineering</option></select>
+<input id="lectureCourse" placeholder="Course e.g. COS 101" required>
+<textarea id="lectureDescription" placeholder="Description"></textarea>
+<select id="lectureLevel"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<input id="lectureDuration" placeholder="Duration e.g. 4 weeks">
+<input id="lectureLink" type="url" placeholder="Content URL - YouTube / PDF link" required>
+<label><input style="width:auto" type="checkbox" checked> Publish this lesson</label><br><br>
+<button class="btn" style="width:100%">💾 Save Lesson</button>
+<p class="msg" id="lectureMsg"></p></form>
+<h3 class="bar">All Lessons</h3>
+<div style="overflow:auto"><table><tr><th>#</th><th>Title</th><th>Course</th><th>Status</th><th>Action</th></tr>
+<tbody id="lessonsBody"></tbody></table></div></section>
+</div></div></main>
+<footer><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i><br>© 2026</footer>
 </div>
 
-<div class="section" id="about">
-<h2>About This School</h2>
-<p class="sub">This school was built free of charge, for the sake of Allah, so that every student can learn without paying anything.</p>
-</div>
-
-<footer>
-<p>🎓 <span>Umar Young Prof Polytechnic</span></p>
-<p>Free education for every student</p>
-</footer>
-
-</body>
-</html>
+<script>
+const $=id=>document.getElementById(id);
+const LESSONS=[
+{t:"Introduction to Computing",c:"Computer Science",d:"4 weeks",img:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700"},
+{t:"Mathematics Fundamentals",c:"Mathematics",d:"6 weeks",img:"https://images.unsplash.com/photo-1509228468518-180dd4864904?w=700"},
+{t:"Basic Science",c:"Science",d:"5 weeks",img:"https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=700"}];
+function lessonCards(el){$(el).innerHTML=LESSONS.map(l=>`<div class="card lesson"><img src="${l.img}"><h3 style="margin:10px 0">${l.t}</h3><p>${l.c}</p><p><span class="badge">Beginner</span> ◷ ${l.d}</p><br><button class="btn navy" style="width:100%" onclick="show('loginView')">▶ Open Lesson</button></div>`).join("");}
+lessonCards("lessonGrid");lessonCards("myLessons");
+function show(id){["loginView","homeView","studentView","adminView"].forEach(x=>$(x).classList.add("hidden"));$(id).classList.remove("hidden");window.scrollTo(0,0);}
+function startQuiz(){$("quizBox").innerHTML=`<div class="card" style="margin-top:16px"><h3>Quiz: Brain of computer?</h3><label><input style="width:auto" type="radio" name="q" value="0"> RAM</label><br><label><input style="width:auto" type="radio" name="q" value="1"> CPU</label><br><br><button class="btn" onclick="alert(document.querySelector('input[name=q]:checked')?.value==1?'Correct! 100%':'Wrong answer')">Submit</button></div>`;}
+const URL_="https://kwadxnoihunncvdcztqp.supabase.co",KEY="sb_publishable_FVtyBAbZY3ld8rdQgFAK1g_L0uVsGrW",ADMIN="salihuumar832@gmail.com";
+let token=localStorage.getItem("token")||"",currentUser=JSON.parse(localStorage.getItem("user")||"null");
+async function api(p,m="GET",b=null){const r=await fetch(URL_+p,{method:m,headers:{apikey:KEY,"Content-Type":"application/json",Authorization:"Bearer "+(token||KEY),Prefer:"return=representation"},body:b?JSON.stringify(b):null});const t=await r.text();let d=null;try{d=t?JSON.parse(t):null}catch(e){}if(!r.ok)throw new Error((d&&(d.msg||d.message))||t);return d;}
+function saveSession(d){token=d.access_token;currentUser=d.user;localStorage.setItem("token",token);localStorage.setItem("user",JSON.stringify(currentUser));}
+$("signupForm").onsubmit=async e=>{e.preventDefault();if($("password").value!=$("confirmPassword").value)return $("signupMsg").textContent="Passwords do not match.";const s={full_name:$("fullName").value,email:$("email").value.trim(),phone:$("phone").value,programme:$("programme").value};$("signupMsg").textContent="Registering...";try{const d=await api("/auth/v1/signup","POST",{email:s.email,password:$("password").value});if(!d.access_token)throw new Error("Turn OFF Confirm email in Supabase, then login.");saveSession(d);try{await api("/rest/v1/students","POST",{...s,user_id:d.user.id})}catch(x){}openDashboard(s);}catch(x){$("signupMsg").textContent=x.message;}};
+$("signinForm").onsubmit=async e=>{e.preventDefault();$("signinMsg").textContent="Signing in...";try{const d=await api("/auth/v1/token?grant_type=password","POST",{email:$("loginEmail").value.trim(),password:$("loginPassword").value});saveSession(d);openDashboard();}catch(x){$("signinMsg").textContent=x.message;}};
+$("forgotLink").onclick=e=>{e.preventDefault();$("forgotForm").classList.toggle("hidden");};
+$("forgotForm").onsubmit=async e=>{e.preventDefault();try{await api("/auth/v1/recover","POST",{email:$("forgotEmail").value});$("resetForm").classList.remove("hidden");}catch(x){$("forgotMsg").textContent=x.message;}};
+$("resetForm").onsubmit=async e=>{e.preventDefault();try{const d=await api("/auth/v1/verify","POST",{email:$("forgotEmail").value,token:$("resetCode").value,type:"recovery"});saveSession(d);await api("/auth/v1/user","PUT",{password:$("newPassword").value});$("resetMsg").textContent="Password changed. Login now.";}catch(x){$("resetMsg").textContent=x.message;}};
+async function openDashboard(saved){if(currentUser.email==ADMIN){show("adminView");loadStudents();loadAdminLessons();return;}
+let st=saved||{full_name:currentUser.email.split("@")[0],programme:"Computer Science"};
+try{let r=await api("/rest/v1/students?select=*&user_id=eq."+currentUser.id);if(r[0])st=r[0];}catch(x){}
+$("studentName").textContent=st.full_name;$("studentProgramme").textContent="🎓 "+st.programme;
+$("studentId").textContent="Student ID: UYP2026"+currentUser.id.slice(0,3).toUpperCase();
+show("studentView");loadMyLessons(st.programme);}
+async function loadMyLessons(p){try{const d=await api("/rest/v1/lessons?select=*&programme=eq."+encodeURIComponent(p)+"&published=eq.true");if(d.length){$("lessonCount").textContent=d.length;$("myLessons").innerHTML=d.map(l=>`<div class="card"><h3>${l.title}</h3><p>${l.course}</p><p>${l.description||""}</p><br><a class="btn navy" target="_blank" href="${l.link}">▶ Continue Learning</a></div>`).join("");}}catch(x){}}
+async function loadStudents(){try{const d=await api("/rest/v1/students?select=*&order=created_at.desc");$("totalStudents").textContent=d.length;$("studentsBody").innerHTML=d.map((s,i)=>`<tr><td>${i+1}</td><td>${s.full_name}</td><td>${s.email}</td><td>${s.programme}</td><td><span class="badge">Active</span></td></tr>`).join("")||"<tr><td colspan=5>No students yet</td></tr>";}catch(x){$("studentsBody").innerHTML=`<tr><td colspan=5>${x.message}</td></tr>`;}}
+$("studentSearch").oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll("#studentsBody tr").forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?"":"none");};
+async function loadAdminLessons(){try{const d=await api("/rest/v1/lessons?select=*&order=created_at.desc");$("totalLessons").textContent=d.length;$("lessonsBody").innerHTML=d.map((l,i)=>`<tr><td>${i+1}</td><td>${l.title}</td><td>${l.course}</td><td><span class="badge">Published</span></td><td><a class="btn navy" target="_blank" href="${l.link}">👁</a> <button class="btn" onclick="delLesson('${l.id}')">🗑</button></td></tr>`).join("")||"<tr><td colspan=5>No lessons yet</td></tr>";}catch(x){}}
+async function delLesson(id){await api("/rest/v1/lessons?id=eq."+id,"DELETE");loadAdminLessons();}
+$("lectureForm").onsubmit=async e=>{e.preventDefault();try{await api("/rest/v1/lessons","POST",{programme:$("lectureProgramme").value,course:$("lectureCourse").value,title:$("lectureTitle").value,description:($("lectureLevel").value+" • "+$("lectureDuration").value+" • "+$("lectureDescription").value),link:$("lectureLink").value,published:true});$("lectureMsg").textContent="Lesson saved successfully.";e.target.reset();loadAdminLessons();}catch(x){$("lectureMsg").textContent=x.message;}};
+function logout(){localStorage.removeItem("token");localStorage.removeItem("user");location.reload();}
+if(token&&currentUser)openDashboard();
+</script></body></html>
