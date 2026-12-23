@@ -1,16 +1,67 @@
 <!DOCTYPE html>
-<html lang="ha">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Umar Young Prof</title>
+<title>Umar Young Prof University</title>
 <style>
-body { font-family: sans-serif; text-align: center; padding: 50px 20px; background: #f0f4f8; }
-h1 { color: #1a73e8; }
+*{box-sizing:border-box}body{font-family:sans-serif;margin:0;background:#eef3f8;color:#222}
+header{background:#0b3d91;color:#fff;text-align:center;padding:35px 15px}
+nav{background:#062a66;padding:12px;text-align:center;position:sticky;top:0}
+nav a{color:#fff;margin:0 8px;text-decoration:none;font-weight:bold;font-size:14px}
+section{background:#fff;margin:15px;padding:20px;border-radius:12px}
+h2{color:#0b3d91}.card{background:#f0f4f8;padding:12px;margin:8px 0;border-radius:8px}
+input,textarea,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{background:#0b3d91;color:#fff;border:0;padding:14px;width:100%;border-radius:8px;font-weight:bold}
+#result,#assignResult{margin-top:12px;padding:12px;border-radius:8px;font-weight:bold}
+footer{text-align:center;padding:20px;color:#555}
 </style>
 </head>
 <body>
-<h1>Barka da zuwa!</h1>
-<p>Website dina ya tashi a Vercel. 🎉</p>
+<header><h1>Umar Young Prof University</h1><p>Electronic Engineering Department</p><p>Learn. Build. Innovate.</p></header>
+<nav><a href="#courses">Courses</a><a href="#notes">Notes</a><a href="#exam">Exam</a><a href="#assignment">Assignment</a></nav>
+
+<section id="courses"><h2>Courses</h2>
+<div class="card"><b>EEE 101</b> Introduction to Electrical Engineering - 2 Units</div>
+<div class="card"><b>EEE 201</b> Circuit Theory I - 3 Units</div>
+<div class="card"><b>EEE 202</b> Electronic Devices - 3 Units</div>
+<div class="card"><b>EEE 301</b> Digital Electronics - 3 Units</div>
+<div class="card"><b>EEE 401</b> Power Systems - 3 Units</div>
+<div class="card"><b>EEE 501</b> Control Systems - 3 Units</div></section>
+
+<section id="notes"><h2>Lecture Notes</h2>
+<div class="card"><b>Ohm's Law:</b> V = I x R. Voltage equals current times resistance.</div>
+<div class="card"><b>Capacitor:</b> Stores electrical energy in an electric field.</div>
+<div class="card"><b>Diode:</b> Allows current to flow in one direction only.</div>
+<div class="card"><b>Transistor:</b> Used for amplification and switching.</div></section>
+
+<section id="exam"><h2>CBT Examination</h2>
+<p>1. SI unit of force?</p><select id="q1"><option value="">Choose</option><option>Joule</option><option>Newton</option><option>Watt</option></select>
+<p>2. Ohm's Law is?</p><select id="q2"><option value="">Choose</option><option>V=IR</option><option>P=VI only</option><option>F=ma</option></select>
+<p>3. Unit of resistance?</p><select id="q3"><option value="">Choose</option><option>Ampere</option><option>Volt</option><option>Ohm</option></select>
+<p>4. A diode allows current in?</p><select id="q4"><option value="">Choose</option><option>One direction</option><option>Both directions</option><option>No direction</option></select>
+<p>5. Unit of power?</p><select id="q5"><option value="">Choose</option><option>Watt</option><option>Ohm</option><option>Newton</option></select>
+<button onclick="markExam()">Submit Exam</button><div id="result"></div></section>
+
+<section id="assignment"><h2>Assignment</h2>
+<p>Explain Engineering. Mention at least 3 of: science, maths, design, build, technology.</p>
+<input id="stuName" placeholder="Your full name">
+<textarea id="stuAnswer" rows="5" placeholder="Write your answer here"></textarea>
+<button onclick="markAssignment()">Submit Assignment</button><div id="assignResult"></div></section>
+
+<footer>Umar Young Prof University - Electronic Engineering</footer>
+<script>
+function markExam(){let score=0;
+if(q1.value=="Newton")score++;if(q2.value=="V=IR")score++;
+if(q3.value=="Ohm")score++;if(q4.value=="One direction")score++;
+if(q5.value=="Watt")score++;
+result.style.background=score>=3?"#d4edda":"#f8d7da";
+result.innerHTML="Your Score: "+score+"/5 - "+(score>=3?"PASS. Well done!":"FAIL. Read the notes and try again.");}
+function markAssignment(){let a=stuAnswer.value.toLowerCase();let words=["science","maths","design","build","technology"];let found=0;
+words.forEach(w=>{if(a.includes(w))found++});
+let pass=found>=3&&a.length>60;
+assignResult.style.background=pass?"#d4edda":"#f8d7da";
+assignResult.innerHTML=stuName.value+": "+(pass?"DAI DAI. Assignment accepted.":"KUSKURE. Mention 3 keywords and write more.");}
+</script>
 </body>
 </html>
