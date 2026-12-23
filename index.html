@@ -3,65 +3,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Umar Young Prof University</title>
+<title>Umar Young Prof Polytechnic</title>
 <style>
-*{box-sizing:border-box}body{font-family:sans-serif;margin:0;background:#eef3f8;color:#222}
-header{background:#0b3d91;color:#fff;text-align:center;padding:35px 15px}
-nav{background:#062a66;padding:12px;text-align:center;position:sticky;top:0}
-nav a{color:#fff;margin:0 8px;text-decoration:none;font-weight:bold;font-size:14px}
-section{background:#fff;margin:15px;padding:20px;border-radius:12px}
-h2{color:#0b3d91}.card{background:#f0f4f8;padding:12px;margin:8px 0;border-radius:8px}
-input,textarea,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
-button{background:#0b3d91;color:#fff;border:0;padding:14px;width:100%;border-radius:8px;font-weight:bold}
-#result,#assignResult{margin-top:12px;padding:12px;border-radius:8px;font-weight:bold}
-footer{text-align:center;padding:20px;color:#555}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6fb;color:#1a2340}
+header{background:#0b1f4b;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.logo{font-size:20px;font-weight:bold}
+.logo span{color:#f5b301}
+nav a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px}
+.hero{background:linear-gradient(135deg,#0b1f4b,#1450b4);color:#fff;text-align:center;padding:70px 20px}
+.hero h1{font-size:38px;margin-bottom:14px}
+.hero h1 span{color:#f5b301}
+.hero p{font-size:18px;max-width:650px;margin:0 auto 26px;line-height:1.6}
+.btn{display:inline-block;background:#f5b301;color:#0b1f4b;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}
+.btn2{background:#fff;color:#0b1f4b}
+.section{max-width:1100px;margin:0 auto;padding:50px 20px}
+.section h2{text-align:center;font-size:30px;color:#0b1f4b;margin-bottom:8px}
+.sub{text-align:center;color:#555;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.icon{font-size:42px;margin-bottom:12px}
+.card h3{color:#0b1f4b;margin-bottom:8px}
+.card p{color:#555;line-height:1.5;font-size:15px}
+.ai{background:#0b1f4b;color:#fff;border-radius:20px;text-align:center;padding:44px 24px}
+.ai h2{color:#f5b301}
+.ai p{max-width:600px;margin:10px auto 22px;line-height:1.6}
+footer{background:#071633;color:#ccc;text-align:center;padding:28px 20px;line-height:1.7}
+footer span{color:#f5b301}
 </style>
 </head>
 <body>
-<header><h1>Umar Young Prof University</h1><p>Electronic Engineering Department</p><p>Learn. Build. Innovate.</p></header>
-<nav><a href="#courses">Courses</a><a href="#notes">Notes</a><a href="#exam">Exam</a><a href="#assignment">Assignment</a></nav>
 
-<section id="courses"><h2>Courses</h2>
-<div class="card"><b>EEE 101</b> Introduction to Electrical Engineering - 2 Units</div>
-<div class="card"><b>EEE 201</b> Circuit Theory I - 3 Units</div>
-<div class="card"><b>EEE 202</b> Electronic Devices - 3 Units</div>
-<div class="card"><b>EEE 301</b> Digital Electronics - 3 Units</div>
-<div class="card"><b>EEE 401</b> Power Systems - 3 Units</div>
-<div class="card"><b>EEE 501</b> Control Systems - 3 Units</div></section>
+<header>
+<div class="logo">🎓 Umar <span>Young Prof</span></div>
+<nav>
+<a href="#departments">Departments</a>
+<a href="#ai">AI Malam</a>
+<a href="#about">About</a>
+</nav>
+</header>
 
-<section id="notes"><h2>Lecture Notes</h2>
-<div class="card"><b>Ohm's Law:</b> V = I x R. Voltage equals current times resistance.</div>
-<div class="card"><b>Capacitor:</b> Stores electrical energy in an electric field.</div>
-<div class="card"><b>Diode:</b> Allows current to flow in one direction only.</div>
-<div class="card"><b>Transistor:</b> Used for amplification and switching.</div></section>
+<div class="hero">
+<h1>Welcome to <span>Umar Young Prof</span> Polytechnic</h1>
+<p>A free school for every student. Learn your courses, read your lecture notes, write your exams, and ask AI Malam any question, anytime.</p>
+<a class="btn" href="#departments">Start Learning</a>
+<a class="btn btn2" href="#ai">🤖 Ask AI Malam</a>
+</div>
 
-<section id="exam"><h2>CBT Examination</h2>
-<p>1. SI unit of force?</p><select id="q1"><option value="">Choose</option><option>Joule</option><option>Newton</option><option>Watt</option></select>
-<p>2. Ohm's Law is?</p><select id="q2"><option value="">Choose</option><option>V=IR</option><option>P=VI only</option><option>F=ma</option></select>
-<p>3. Unit of resistance?</p><select id="q3"><option value="">Choose</option><option>Ampere</option><option>Volt</option><option>Ohm</option></select>
-<p>4. A diode allows current in?</p><select id="q4"><option value="">Choose</option><option>One direction</option><option>Both directions</option><option>No direction</option></select>
-<p>5. Unit of power?</p><select id="q5"><option value="">Choose</option><option>Watt</option><option>Ohm</option><option>Newton</option></select>
-<button onclick="markExam()">Submit Exam</button><div id="result"></div></section>
+<div class="section" id="departments">
+<h2>Our Departments</h2>
+<p class="sub">Choose your department and start learning</p>
+<div class="grid">
+<div class="card"><div class="icon">⚡</div><h3>Electrical Engineering</h3><p>ND and HND courses, notes and exams.</p></div>
+<div class="card"><div class="icon">💻</div><h3>Computer Science</h3><p>Programming, networking and more.</p></div>
+<div class="card"><div class="icon">⚙️</div><h3>Mechanical Engineering</h3><p>Machines, thermodynamics and design.</p></div>
+<div class="card"><div class="icon">🏗️</div><h3>Civil Engineering</h3><p>Structures, surveying and construction.</p></div>
+<div class="card"><div class="icon">💼</div><h3>Business Administration</h3><p>Management, marketing and business law.</p></div>
+<div class="card"><div class="icon">🧮</div><h3>Accountancy</h3><p>Financial accounting and auditing.</p></div>
+<div class="card"><div class="icon">📡</div><h3>Mass Communication</h3><p>Journalism, broadcasting and media.</p></div>
+<div class="card"><div class="icon">🔬</div><h3>Science Lab Technology</h3><p>Chemistry, biology and physics labs.</p></div>
+</div>
+</div>
 
-<section id="assignment"><h2>Assignment</h2>
-<p>Explain Engineering. Mention at least 3 of: science, maths, design, build, technology.</p>
-<input id="stuName" placeholder="Your full name">
-<textarea id="stuAnswer" rows="5" placeholder="Write your answer here"></textarea>
-<button onclick="markAssignment()">Submit Assignment</button><div id="assignResult"></div></section>
+<div class="section" id="ai">
+<div class="ai">
+<h2>🤖 AI Malam</h2>
+<p>Do you have a question in any course? Ask AI Malam and get a simple explanation immediately, day or night.</p>
+<a class="btn" href="#ai">Ask a Question</a>
+</div>
+</div>
 
-<footer>Umar Young Prof University - Electronic Engineering</footer>
-<script>
-function markExam(){let score=0;
-if(q1.value=="Newton")score++;if(q2.value=="V=IR")score++;
-if(q3.value=="Ohm")score++;if(q4.value=="One direction")score++;
-if(q5.value=="Watt")score++;
-result.style.background=score>=3?"#d4edda":"#f8d7da";
-result.innerHTML="Your Score: "+score+"/5 - "+(score>=3?"PASS. Well done!":"FAIL. Read the notes and try again.");}
-function markAssignment(){let a=stuAnswer.value.toLowerCase();let words=["science","maths","design","build","technology"];let found=0;
-words.forEach(w=>{if(a.includes(w))found++});
-let pass=found>=3&&a.length>60;
-assignResult.style.background=pass?"#d4edda":"#f8d7da";
-assignResult.innerHTML=stuName.value+": "+(pass?"DAI DAI. Assignment accepted.":"KUSKURE. Mention 3 keywords and write more.");}
-</script>
+<div class="section" id="about">
+<h2>About This School</h2>
+<p class="sub">This school was built free of charge, for the sake of Allah, so that every student can learn without paying anything.</p>
+</div>
+
+<footer>
+<p>🎓 <span>Umar Young Prof Polytechnic</span></p>
+<p>Free education for every student</p>
+</footer>
+
 </body>
 </html>
