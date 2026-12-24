@@ -1,257 +1,1906 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Umar Young Prof University</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#eef3fb;color:#0b2a5b}
-.hidden{display:none!important}
-.btn{background:#ffc400;color:#001f5b;border:0;padding:14px 22px;border-radius:12px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block}
-.navy{background:#002766;color:#fff}
-input,select,textarea{width:100%;padding:15px;margin-bottom:13px;border:1px solid #cbd6e6;border-radius:12px;background:#fff}
-.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 3px 12px #0002}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.logo{width:130px;height:130px;margin:auto;background:#fff;border:6px solid #d4a017;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:38px}
-.logo b{font-size:11px;color:#002766}
-.loginHero{background:linear-gradient(#002766cc,#00276699),url(https://images.unsplash.com/photo-1562774053-701939374585?w=1200) center/cover;color:#fff;text-align:center;padding:35px 20px 55px;border-bottom:8px solid #ffc400;border-radius:0 0 45% 45%/0 0 35px 35px}
-.loginCard{max-width:520px;margin:-35px auto 25px;background:#fff;border-radius:25px;padding:28px;box-shadow:0 5px 20px #0003;text-align:center;position:relative}
-.loginCard .btn{width:100%;margin-top:8px}
-.outline{background:#fff;border:2px solid #002766;color:#002766}
-header{background:#002766;color:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:5px solid #ffc400;position:sticky;top:0;z-index:9}
-header i{color:#ffc400}
-main{max-width:1150px;margin:auto;padding:20px 5% 90px}
-.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;background:#fff;border-radius:20px;overflow:hidden}
-.hero div{padding:28px}.hero img{width:100%;height:100%;object-fit:cover}
-.hero h1{font-size:42px;line-height:1.15}
-.title{text-align:center;margin:32px 0 18px;font-size:30px}
-.lesson img{width:100%;height:150px;object-fit:cover;border-radius:12px}
-.badge{background:#d9f7df;color:#087a2e;padding:4px 10px;border-radius:15px;font-size:13px;font-weight:bold}
-.banner{background:#002766;color:#fff;border-radius:18px;padding:24px;display:flex;justify-content:space-between;align-items:center;margin-top:25px}
-.profile{background:linear-gradient(90deg,#002766ee,#00276688),url(https://images.unsplash.com/photo-1562774053-701939374585?w=1200) center/cover;color:#fff;border-radius:20px;padding:25px;display:flex;gap:20px;align-items:center}
-.avatar{width:115px;height:115px;border-radius:50%;border:5px solid #ffc400;object-fit:cover}
-.pill{background:#ffc400;color:#002766;padding:7px 14px;border-radius:20px;font-weight:bold;display:inline-block}
-.active{background:#12a150;color:#fff;padding:7px 14px;border-radius:20px;font-weight:bold;margin-left:auto}
-.stat{text-align:center}.stat b{font-size:34px;display:block}
-.bar{background:#002766;color:#fff;padding:15px 18px;border-radius:12px;margin:24px 0 14px;border-left:8px solid #ffc400}
-.quick{text-align:center;font-size:30px}.quick p{font-size:15px;font-weight:bold;margin-top:8px}
-.progress{height:16px;background:#dbe4f2;border-radius:20px;overflow:hidden}
-.progress div{height:100%;width:70%;background:#0057b8}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:#002766;color:#fff;display:flex;justify-content:space-around;padding:12px;z-index:9}
-.bottom a{color:#fff;text-decoration:none;text-align:center;font-weight:bold}
-.bottom a:first-child{color:#ffc400;border-bottom:4px solid #ffc400}
-.admin{display:grid;grid-template-columns:210px 1fr;gap:16px}
-.side{background:#002766;color:#fff;border-radius:18px;padding:16px;height:fit-content}
-.side a{display:block;color:#fff;text-decoration:none;padding:13px;border-radius:10px;font-weight:bold}
-.side a:hover,.side .on{background:#ffc400;color:#002766}
-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
-th{background:#002766;color:#fff}th,td{padding:12px;text-align:left;border-bottom:1px solid #e5eaf2}
-.chart{display:flex;align-items:end;gap:35px;height:180px;padding:20px}
-.chart div{background:#0057b8;color:#fff;width:55px;text-align:center;font-weight:bold}
-footer{background:#002766;color:#fff;text-align:center;padding:24px;border-top:6px solid #ffc400}
-footer i{color:#ffc400}
-.msg{text-align:center;margin-top:10px}
-@media(max-width:750px){.hero,.admin{grid-template-columns:1fr}.hero h1{font-size:32px}.profile{flex-wrap:wrap}}
-</style></head><body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+  <div class="auth-wrap">
+    <div class="crest-fallback">UYP</div>
+    <div class="college-title">Umar Young Prof Online Polytechnic College</div>
+    <div class="college-sub">KNOWLEDGE. INNOVATION. EXCELLENCE.</div>
+    <div class="notice">Free study-help platform for ND and HND students. We do not award certificates.</div>
 
-<!-- 1 LOGIN -->
-<div id="loginView">
-<div class="loginHero"><div class="logo">🎓<b>UMAR YOUNG PROF<br>UNIVERSITY</b></div>
-<h1 style="margin-top:15px">Umar Young Prof University</h1>
-<p>Online University of Science and Technology</p></div>
-<div class="loginCard"><h2>Welcome Back</h2>
-<p style="margin:8px 0 18px">Sign in to access your learning portal</p>
-<form id="signinForm">
-<input id="loginEmail" type="email" placeholder="👤 Email Address or Student ID" required>
-<input id="loginPassword" type="password" placeholder="🔒 Password" required>
-<button class="btn navy">Login →</button></form>
-<button class="btn outline" onclick="show('homeView');document.getElementById('register').scrollIntoView()">👤+ Register as a Student</button>
-<p style="margin:14px">or</p>
-<a href="#" id="forgotLink">Forgot Password?</a>
-<p class="msg" id="signinMsg"></p>
-<form id="forgotForm" class="hidden"><br><input id="forgotEmail" type="email" placeholder="Your Email" required>
-<button class="btn">Send Code</button><p class="msg" id="forgotMsg"></p></form>
-<form id="resetForm" class="hidden"><input id="resetCode" placeholder="Code From Email" required>
-<input id="newPassword" type="password" placeholder="New Password" minlength="8" required>
-<button class="btn">Save Password</button><p class="msg" id="resetMsg"></p></form></div>
-<footer><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i><br>© 2026</footer>
-</div>
+    <div class="auth-card">
+      <div class="auth-tabs">
+        <button id="loginTab" class="active" onclick="showLogin()">Log In</button>
+        <button id="signupTab" onclick="showSignup()">Sign Up</button>
+      </div>
 
-<!-- 2 HOME -->
-<div id="homeView" class="hidden">
-<header><div><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></div>
-<button class="btn" onclick="show('loginView')">☰ Login</button></header>
-<main>
-<div class="hero"><div><h1>Learn Today.<br>Lead Tomorrow.</h1>
-<p style="margin:16px 0;line-height:1.7">Umar Young Prof University is an online learning institution committed to knowledge, science and technology.</p>
-<a class="btn" href="#register">Apply for Admission</a>
-<a class="btn navy" href="#lessons">Explore Lessons</a></div>
-<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900"></div>
+      <form id="loginForm" class="auth-form">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <button type="submit" class="btn-gold">Log In</button>
+        <p id="loginError" class="error-msg"></p>
+      </form>
 
-<h2 class="title">About Our University</h2>
-<div class="grid"><div class="card"><img style="width:100%;border-radius:12px" src="https://images.unsplash.com/photo-1562774053-701939374585?w=900"></div>
-<div class="card"><p>An online educational platform designed to make learning accessible and convenient. Our aim is to provide quality education, encourage innovation and develop useful skills.</p><br>
-<p><b>Our Vision:</b> Quality learning for a better future.</p>
-<p><b>Our Mission:</b> Accessible education and useful skills.</p><br>
-<span class="pill">Founder & Chancellor: Umar Salihu</span></div></div>
+      <form id="signupForm" class="auth-form hidden">
+        <input type="text" id="signupName" placeholder="Full Name" required>
+        <input type="email" id="signupEmail" placeholder="Email" required>
+        <input type="password" id="signupPassword" placeholder="Password (min 6 characters)" required>
+        <button type="submit" class="btn-navy">Sign Up</button>
+        <p id="signupError" class="error-msg"></p>
+      </form>
+    </div>
 
-<h2 class="title" id="lessons">Available Lessons</h2>
-<div class="grid" id="lessonGrid"></div>
+    <p class="auth-footer">umaryoungprof@gmail.com | Nigeria</p>
+  </div>
 
-<div class="banner"><div><h2>🎓 Student Registration</h2><p>Complete the form below to register for our programmes.</p></div>
-<a class="btn" href="#register">Register Now ›</a></div>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">
+        Umar Young Prof
+        <small>Online Polytechnic College</small>
+      </div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="register.html">Registration</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
 
-<section id="register"><h2 class="title">Register as a Student</h2>
-<form id="signupForm" class="card" style="max-width:540px;margin:auto">
-<input id="fullName" placeholder="Full Name" required>
-<input id="email" type="email" placeholder="Email" required>
-<input id="phone" placeholder="Phone Number" required>
-<select id="programme" required><option value="">Select Programme</option>
-<option>Computer Science</option><option>Mathematics</option><option>Physics</option>
-<option>Chemistry</option><option>Biology</option><option>Medicine and Surgery</option>
-<option>Nursing Science</option><option>Pharmacy</option><option>Business Administration</option>
-<option>Accounting</option><option>Economics</option>
-<option>B.Eng Electrical and Electronics Engineering</option><option>B.Eng Computer Engineering</option>
-<option>B.Eng Mechanical Engineering</option><option>B.Eng Civil Engineering</option></select>
-<input id="password" type="password" placeholder="Create Password" minlength="8" required>
-<input id="confirmPassword" type="password" placeholder="Confirm Password" minlength="8" required>
-<button class="btn" style="width:100%">Register</button><p class="msg" id="signupMsg"></p></form></section>
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Learn Today. Lead Tomorrow.</h1>
+      <p>A free study-help platform for Nigerian ND and HND students. Read clear weekly notes with worked examples, practice questions and answers.</p>
+      <div class="hero-buttons">
+        <a href="register.html" class="btn-gold">Start Learning</a>
+        <a href="lessons.html" class="btn-navy">Explore Lessons</a>
+      </div>
+    </div>
+  </section>
 
-<h2 class="title">Contact Us</h2>
-<div class="grid"><div class="card">📞 <b>Call Us</b><p>Umar Young Prof University</p></div>
-<div class="card">✉ <b>Email Us</b><p>salihuumar832@gmail.com</p></div>
-<div class="card">📍 <b>Our Location</b><p>Umar Young Prof University, Nigeria</p></div></div>
-</main><footer><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></footer>
-</div>
+  <section class="section">
+    <h2>About Our Polytechnic College</h2>
+    <div class="about-photo"></div>
+    <p>Umar Young Prof Online Polytechnic College is a free online study-help platform created for Nigerian ND and HND students. We write clear, original study notes to help you understand your course topics, prepare for tests and revise for examinations.</p>
+    <p>We are not a degree-awarding institution. We do not grant admission and we do not issue certificates, diplomas or any academic award. Our materials are for personal study support only. Always confirm your curriculum with your own school or with the National Board for Technical Education (NBTE).</p>
 
-<!-- 3 STUDENT -->
-<div id="studentView" class="hidden">
-<header><div><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></div>
-<button class="btn" onclick="logout()">☰ Logout</button></header>
-<main>
-<div class="profile"><img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400">
-<div><p>Welcome Back,</p><h1 id="studentName">Student</h1>
-<span class="pill" id="studentProgramme">Computer Science</span>
-<p id="studentId" style="margin-top:8px">Student ID: UYP2026001</p></div>
-<span class="active">● Active</span></div>
+    <div class="vm-grid">
+      <div class="vm-card">
+        <h4>Vision</h4>
+        <p>To become Nigeria's most accessible online study-help platform for ND and HND students, helping learners understand technical and vocational subjects clearly.</p>
+      </div>
+      <div class="vm-card">
+        <h4>Mission</h4>
+        <p>To provide free, original and practical study notes for Nigerian ND and HND students, available on any device, at any time.</p>
+      </div>
+    </div>
 
-<div class="grid" style="margin-top:16px">
-<div class="card stat">📖<b>6</b>My Courses</div>
-<div class="card stat">▶<b id="lessonCount">12</b>Lessons Accessed</div>
-<div class="card stat">✔<b>85%</b>Progress</div></div>
+    <div class="founder-box">Founder: Umar Salihu</div>
+  </section>
 
-<h3 class="bar">Quick Actions</h3>
-<div class="grid">
-<div class="card quick">📖<p>View Lessons</p></div>
-<div class="card quick" onclick="startQuiz()">☑<p>Take Quiz</p></div>
-<div class="card quick" onclick="alert(document.getElementById('studentName').textContent+' - Certificate')">🎓<p>My Certificate</p></div>
-<div class="card quick">👤<p>Update Profile</p></div></div>
-<div id="quizBox"></div>
+  <section class="section">
+    <h2>Available Lessons</h2>
+    <div class="lesson-grid">
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>The Atom and Electric Current</h3>
+          <div class="meta"><strong>Subject:</strong> Electrical Engineering Science I</div>
+          <div class="meta"><strong>Level:</strong> ND 1, First Semester</div>
+          <div class="meta"><strong>Duration:</strong> 1 week</div>
+          <a class="open-btn" href="lessons/eee-nd1-sem1/week1-atom.html">Open Lesson</a>
+        </div>
+      </div>
 
-<h3 class="bar">My Current Lessons</h3>
-<div class="grid" id="myLessons"></div>
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Ohm's Law and DC Circuits</h3>
+          <div class="meta"><strong>Subject:</strong> Electrical Engineering Science I</div>
+          <div class="meta"><strong>Level:</strong> ND 1, First Semester</div>
+          <div class="meta"><strong>Duration:</strong> 1 week</div>
+          <a class="open-btn" href="lessons/eee-nd1-sem1/week2-ohm.html">Open Lesson</a>
+        </div>
+      </div>
 
-<div class="card" style="margin-top:18px"><b>📈 Your Learning Journey</b>
-<p>Keep learning to achieve your goals.</p>
-<div class="progress"><div></div></div><p style="text-align:right">70% Complete</p></div>
-</main>
-<nav class="bottom"><a href="#">🏠<br>Home</a><a href="#myLessons">📖<br>Lessons</a>
-<a href="#" onclick="startQuiz()">🏆<br>Results</a><a href="#" onclick="logout()">⚙<br>Settings</a></nav>
-</div>
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Semester Index — EEC 114</h3>
+          <div class="meta"><strong>Subject:</strong> Electrical Engineering Science I</div>
+          <div class="meta"><strong>Level:</strong> ND 1, First Semester</div>
+          <div class="meta"><strong>Duration:</strong> Full semester</div>
+          <a class="open-btn" href="lessons/eee-nd1-sem1/index.html">Open Lesson</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- 4,5,6 ADMIN -->
-<div id="adminView" class="hidden">
-<header><div><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i></div>
-<div>👤 <b>Umar Salihu</b><br>Administrator</div></header>
-<main><div class="admin">
-<aside class="side">
-<a class="on" href="#adminDash">▦ Dashboard</a>
-<a href="#manageStudents">👥 Manage Students</a>
-<a href="#manageLessons">📖 Manage Lessons</a>
-<a href="#manageStudents">📊 View Results</a>
-<a href="#">🎓 Certificates</a><a href="#">⚙ Settings</a>
-<a href="#" onclick="logout()">↩ Logout</a>
-<p style="margin-top:35px;font-style:italic;line-height:1.7">Building Knowledge for a Better Future</p></aside>
+  <section class="reg-banner">
+    <div class="cap">🎓</div>
+    <h3>Student Registration</h3>
+    <p>Create a free student account, choose your programme and level, and start reading.</p>
+    <a href="register.html">Register Now</a>
+  </section>
 
-<div>
-<section id="adminDash"><h2>📊 Admin Dashboard</h2><br>
-<div class="grid">
-<div class="card stat">👥<b id="totalStudents">248</b>Total Students</div>
-<div class="card stat">📖<b id="totalLessons">36</b>Published Lessons</div>
-<div class="card stat">✔<b>57</b>Completed Courses</div>
-<div class="card stat">🏆<b>120</b>Certificates Issued</div></div>
-<div class="grid" style="margin-top:14px">
-<div class="card"><h3>📊 Learning Activity</h3><div class="chart">
-<div style="height:65px">65</div><div style="height:92px">92</div><div style="height:120px">120</div></div>
-<p>Oct &nbsp;&nbsp;&nbsp; Nov &nbsp;&nbsp;&nbsp; Dec</p></div>
-<div class="card"><h3>Quick Actions</h3><br>
-<a class="btn navy" href="#manageLessons">+ Add Lesson</a><br><br>
-<a class="btn" href="#manageStudents">Register Student</a><br><br>
-<a class="btn" style="background:#12a150;color:#fff" href="#manageStudents">View Results</a></div></div>
-<div class="card" style="margin-top:14px"><h3>Recent Activities</h3>
-<p>📖 New lesson added</p><p>👤 New student registered</p>
-<p>🏆 Quiz completed</p><p>🎓 Certificate issued</p></div></section>
+  <section class="section">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+      <div class="contact-item"><strong>Email</strong>umaryoungprof@gmail.com</div>
+      <div class="contact-item"><strong>Location</strong>Nigeria</div>
+    </div>
+  </section>
 
-<section id="manageStudents" style="margin-top:35px"><h2>👥 Manage Students</h2><br>
-<input id="studentSearch" placeholder="🔍 Search by name or email...">
-<div style="overflow:auto"><table><tr><th>#</th><th>Full Name</th><th>Email</th><th>Programme</th><th>Status</th></tr>
-<tbody id="studentsBody"></tbody></table></div></section>
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
 
-<section id="manageLessons" style="margin-top:35px"><h2>📖 Manage Lessons</h2><br>
-<form id="lectureForm" class="card"><h3 class="bar" style="margin-top:0">+ Add New Lesson</h3>
-<input id="lectureTitle" placeholder="Lesson Title *" required>
-<select id="lectureProgramme" required><option value="">Select Programme *</option>
-<option>Computer Science</option><option>Mathematics</option><option>Physics</option>
-<option>Chemistry</option><option>Biology</option><option>Medicine and Surgery</option>
-<option>Nursing Science</option><option>Pharmacy</option><option>Business Administration</option>
-<option>Accounting</option><option>Economics</option>
-<option>B.Eng Electrical and Electronics Engineering</option><option>B.Eng Computer Engineering</option>
-<option>B.Eng Mechanical Engineering</option><option>B.Eng Civil Engineering</option></select>
-<input id="lectureCourse" placeholder="Course e.g. COS 101" required>
-<textarea id="lectureDescription" placeholder="Description"></textarea>
-<select id="lectureLevel"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
-<input id="lectureDuration" placeholder="Duration e.g. 4 weeks">
-<input id="lectureLink" type="url" placeholder="Content URL - YouTube / PDF link" required>
-<label><input style="width:auto" type="checkbox" checked> Publish this lesson</label><br><br>
-<button class="btn" style="width:100%">💾 Save Lesson</button>
-<p class="msg" id="lectureMsg"></p></form>
-<h3 class="bar">All Lessons</h3>
-<div style="overflow:auto"><table><tr><th>#</th><th>Title</th><th>Course</th><th>Status</th><th>Action</th></tr>
-<tbody id="lessonsBody"></tbody></table></div></section>
-</div></div></main>
-<footer><b>Umar Young Prof University</b><br><i>Knowledge. Innovation. Excellence.</i><br>© 2026</footer>
-</div>
+  <script type="module" src="js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="register.html">Registration</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
 
-<script>
-const $=id=>document.getElementById(id);
-const LESSONS=[
-{t:"Introduction to Computing",c:"Computer Science",d:"4 weeks",img:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=700"},
-{t:"Mathematics Fundamentals",c:"Mathematics",d:"6 weeks",img:"https://images.unsplash.com/photo-1509228468518-180dd4864904?w=700"},
-{t:"Basic Science",c:"Science",d:"5 weeks",img:"https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=700"}];
-function lessonCards(el){$(el).innerHTML=LESSONS.map(l=>`<div class="card lesson"><img src="${l.img}"><h3 style="margin:10px 0">${l.t}</h3><p>${l.c}</p><p><span class="badge">Beginner</span> ◷ ${l.d}</p><br><button class="btn navy" style="width:100%" onclick="show('loginView')">▶ Open Lesson</button></div>`).join("");}
-lessonCards("lessonGrid");lessonCards("myLessons");
-function show(id){["loginView","homeView","studentView","adminView"].forEach(x=>$(x).classList.add("hidden"));$(id).classList.remove("hidden");window.scrollTo(0,0);}
-function startQuiz(){$("quizBox").innerHTML=`<div class="card" style="margin-top:16px"><h3>Quiz: Brain of computer?</h3><label><input style="width:auto" type="radio" name="q" value="0"> RAM</label><br><label><input style="width:auto" type="radio" name="q" value="1"> CPU</label><br><br><button class="btn" onclick="alert(document.querySelector('input[name=q]:checked')?.value==1?'Correct! 100%':'Wrong answer')">Submit</button></div>`;}
-const URL_="https://kwadxnoihunncvdcztqp.supabase.co",KEY="sb_publishable_FVtyBAbZY3ld8rdQgFAK1g_L0uVsGrW",ADMIN="salihuumar832@gmail.com";
-let token=localStorage.getItem("token")||"",currentUser=JSON.parse(localStorage.getItem("user")||"null");
-async function api(p,m="GET",b=null){const r=await fetch(URL_+p,{method:m,headers:{apikey:KEY,"Content-Type":"application/json",Authorization:"Bearer "+(token||KEY),Prefer:"return=representation"},body:b?JSON.stringify(b):null});const t=await r.text();let d=null;try{d=t?JSON.parse(t):null}catch(e){}if(!r.ok)throw new Error((d&&(d.msg||d.message))||t);return d;}
-function saveSession(d){token=d.access_token;currentUser=d.user;localStorage.setItem("token",token);localStorage.setItem("user",JSON.stringify(currentUser));}
-$("signupForm").onsubmit=async e=>{e.preventDefault();if($("password").value!=$("confirmPassword").value)return $("signupMsg").textContent="Passwords do not match.";const s={full_name:$("fullName").value,email:$("email").value.trim(),phone:$("phone").value,programme:$("programme").value};$("signupMsg").textContent="Registering...";try{const d=await api("/auth/v1/signup","POST",{email:s.email,password:$("password").value});if(!d.access_token)throw new Error("Turn OFF Confirm email in Supabase, then login.");saveSession(d);try{await api("/rest/v1/students","POST",{...s,user_id:d.user.id})}catch(x){}openDashboard(s);}catch(x){$("signupMsg").textContent=x.message;}};
-$("signinForm").onsubmit=async e=>{e.preventDefault();$("signinMsg").textContent="Signing in...";try{const d=await api("/auth/v1/token?grant_type=password","POST",{email:$("loginEmail").value.trim(),password:$("loginPassword").value});saveSession(d);openDashboard();}catch(x){$("signinMsg").textContent=x.message;}};
-$("forgotLink").onclick=e=>{e.preventDefault();$("forgotForm").classList.toggle("hidden");};
-$("forgotForm").onsubmit=async e=>{e.preventDefault();try{await api("/auth/v1/recover","POST",{email:$("forgotEmail").value});$("resetForm").classList.remove("hidden");}catch(x){$("forgotMsg").textContent=x.message;}};
-$("resetForm").onsubmit=async e=>{e.preventDefault();try{const d=await api("/auth/v1/verify","POST",{email:$("forgotEmail").value,token:$("resetCode").value,type:"recovery"});saveSession(d);await api("/auth/v1/user","PUT",{password:$("newPassword").value});$("resetMsg").textContent="Password changed. Login now.";}catch(x){$("resetMsg").textContent=x.message;}};
-async function openDashboard(saved){if(currentUser.email==ADMIN){show("adminView");loadStudents();loadAdminLessons();return;}
-let st=saved||{full_name:currentUser.email.split("@")[0],programme:"Computer Science"};
-try{let r=await api("/rest/v1/students?select=*&user_id=eq."+currentUser.id);if(r[0])st=r[0];}catch(x){}
-$("studentName").textContent=st.full_name;$("studentProgramme").textContent="🎓 "+st.programme;
-$("studentId").textContent="Student ID: UYP2026"+currentUser.id.slice(0,3).toUpperCase();
-show("studentView");loadMyLessons(st.programme);}
-async function loadMyLessons(p){try{const d=await api("/rest/v1/lessons?select=*&programme=eq."+encodeURIComponent(p)+"&published=eq.true");if(d.length){$("lessonCount").textContent=d.length;$("myLessons").innerHTML=d.map(l=>`<div class="card"><h3>${l.title}</h3><p>${l.course}</p><p>${l.description||""}</p><br><a class="btn navy" target="_blank" href="${l.link}">▶ Continue Learning</a></div>`).join("");}}catch(x){}}
-async function loadStudents(){try{const d=await api("/rest/v1/students?select=*&order=created_at.desc");$("totalStudents").textContent=d.length;$("studentsBody").innerHTML=d.map((s,i)=>`<tr><td>${i+1}</td><td>${s.full_name}</td><td>${s.email}</td><td>${s.programme}</td><td><span class="badge">Active</span></td></tr>`).join("")||"<tr><td colspan=5>No students yet</td></tr>";}catch(x){$("studentsBody").innerHTML=`<tr><td colspan=5>${x.message}</td></tr>`;}}
-$("studentSearch").oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll("#studentsBody tr").forEach(r=>r.style.display=r.textContent.toLowerCase().includes(q)?"":"none");};
-async function loadAdminLessons(){try{const d=await api("/rest/v1/lessons?select=*&order=created_at.desc");$("totalLessons").textContent=d.length;$("lessonsBody").innerHTML=d.map((l,i)=>`<tr><td>${i+1}</td><td>${l.title}</td><td>${l.course}</td><td><span class="badge">Published</span></td><td><a class="btn navy" target="_blank" href="${l.link}">👁</a> <button class="btn" onclick="delLesson('${l.id}')">🗑</button></td></tr>`).join("")||"<tr><td colspan=5>No lessons yet</td></tr>";}catch(x){}}
-async function delLesson(id){await api("/rest/v1/lessons?id=eq."+id,"DELETE");loadAdminLessons();}
-$("lectureForm").onsubmit=async e=>{e.preventDefault();try{await api("/rest/v1/lessons","POST",{programme:$("lectureProgramme").value,course:$("lectureCourse").value,title:$("lectureTitle").value,description:($("lectureLevel").value+" • "+$("lectureDuration").value+" • "+$("lectureDescription").value),link:$("lectureLink").value,published:true});$("lectureMsg").textContent="Lesson saved successfully.";e.target.reset();loadAdminLessons();}catch(x){$("lectureMsg").textContent=x.message;}};
-function logout(){localStorage.removeItem("token");localStorage.removeItem("user");location.reload();}
-if(token&&currentUser)openDashboard();
-</script></body></html>
+  <section class="section">
+    <h2>About Our Polytechnic College</h2>
+    <div class="about-photo"></div>
+    <p>Umar Young Prof Online Polytechnic College is a free online study-help platform based in Nigeria. It was created to help ND and HND students understand technical and vocational subjects using clear, original study notes on their phone or laptop.</p>
+    <p>We are not an accredited institution. Only institutions approved by the National Board for Technical Education (NBTE) may award ND or HND qualifications. We do not grant admission, and we do not award certificates, diplomas or any academic award. Our materials are provided purely for study support. Always confirm your official curriculum with your school or with NBTE.</p>
+
+    <div class="vm-grid">
+      <div class="vm-card">
+        <h4>Vision</h4>
+        <p>To become Nigeria's most accessible online study-help platform for ND and HND students, helping learners understand technical and vocational subjects clearly.</p>
+      </div>
+      <div class="vm-card">
+        <h4>Mission</h4>
+        <p>To provide free, original and practical study notes for Nigerian ND and HND students, available on any device, at any time.</p>
+      </div>
+    </div>
+
+    <div class="founder-box">Founder: Umar Salihu</div>
+  </section>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Areas | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="register.html">Registration</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Study Areas Covered</h2>
+    <p>Below are the subject areas for which we write free study notes. We are a study-help platform, not an accredited institution. These topics are provided to support your own school studies. Medicine and Pharmacy are not covered.</p>
+
+    <div class="vm-grid">
+      <div class="vm-card">
+        <h4>Engineering Technology</h4>
+        <p>Electrical/Electronic Engineering · Mechanical Engineering · Civil Engineering · Computer Engineering · Chemical Engineering · Agricultural Engineering</p>
+      </div>
+      <div class="vm-card">
+        <h4>Science and Technology</h4>
+        <p>Computer Science · Science Laboratory Technology · Statistics · Mathematics and Statistics · Food Technology</p>
+      </div>
+      <div class="vm-card">
+        <h4>Management and Business Studies</h4>
+        <p>Accountancy · Business Administration and Management · Office Technology and Management · Marketing · Public Administration</p>
+      </div>
+      <div class="vm-card">
+        <h4>Environmental Studies</h4>
+        <p>Building Technology · Quantity Surveying · Architecture Technology · Estate Management · Urban and Regional Planning</p>
+      </div>
+      <div class="vm-card">
+        <h4>Communication and Creative Arts</h4>
+        <p>Mass Communication · Fashion Design and Clothing Technology</p>
+      </div>
+      <div class="vm-card">
+        <h4>Applied Sciences</h4>
+        <p>Hospitality Management · Tourism Management · Nutrition and Dietetics</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="register.html">Registration</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Student Registration</h2>
+    <p>This form saves your study preference (programme and level) to your account. It is not an application for admission. We do not award certificates.</p>
+
+    <form id="profileForm" class="profile-form">
+      <label for="programme">Programme</label>
+      <select id="programme" required>
+        <option value="">-- Select Programme --</option>
+        <option>Electrical/Electronic Engineering</option>
+        <option>Mechanical Engineering</option>
+        <option>Civil Engineering</option>
+        <option>Computer Engineering</option>
+        <option>Chemical Engineering</option>
+        <option>Agricultural Engineering</option>
+        <option>Computer Science</option>
+        <option>Science Laboratory Technology</option>
+        <option>Statistics</option>
+        <option>Mathematics and Statistics</option>
+        <option>Food Technology</option>
+        <option>Accountancy</option>
+        <option>Business Administration and Management</option>
+        <option>Office Technology and Management</option>
+        <option>Marketing</option>
+        <option>Public Administration</option>
+        <option>Building Technology</option>
+        <option>Quantity Surveying</option>
+        <option>Architecture Technology</option>
+        <option>Estate Management</option>
+        <option>Urban and Regional Planning</option>
+        <option>Mass Communication</option>
+        <option>Fashion Design and Clothing Technology</option>
+        <option>Hospitality Management</option>
+        <option>Tourism Management</option>
+        <option>Nutrition and Dietetics</option>
+      </select>
+
+      <label for="level">Level</label>
+      <select id="level" required>
+        <option value="">-- Select Level --</option>
+        <option>ND 1</option>
+        <option>ND 2</option>
+        <option>HND 1</option>
+        <option>HND 2</option>
+      </select>
+
+      <label for="semester">Semester</label>
+      <select id="semester" required>
+        <option value="">-- Select Semester --</option>
+        <option>First Semester</option>
+        <option>Second Semester</option>
+      </select>
+
+      <button type="submit" class="btn-gold">Save My Preference</button>
+      <p id="profileStatus" class="error-msg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
+import {
+  getFirestore,
+  doc,
+  setDoc,
+  getDoc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+import { firebaseConfig } from "./firebase-config.js";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+let currentUser = null;
+
+onAuthStateChanged(auth, async (user) => {
+  if (!user) {
+    window.location.replace("index.html");
+    return;
+  }
+  currentUser = user;
+  const ref = doc(db, "students", user.uid);
+  const snap = await getDoc(ref);
+  if (snap.exists()) {
+    const data = snap.data();
+    if (data.programme) document.getElementById("programme").value = data.programme;
+    if (data.level) document.getElementById("level").value = data.level;
+    if (data.semester) document.getElementById("semester").value = data.semester;
+  }
+});
+
+window.toggleMenu = () => {
+  const nav = document.getElementById("mainNav");
+  if (nav) nav.classList.toggle("open");
+};
+
+window.logout = async () => {
+  const { signOut } = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js");
+  await signOut(auth);
+  window.location.replace("index.html");
+};
+
+document.getElementById("profileForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const statusEl = document.getElementById("profileStatus");
+  statusEl.textContent = "";
+
+  if (!currentUser) {
+    statusEl.textContent = "Please log in again.";
+    return;
+  }
+
+  const programme = document.getElementById("programme").value;
+  const level = document.getElementById("level").value;
+  const semester = document.getElementById("semester").value;
+
+  if (!programme || !level || !semester) {
+    statusEl.textContent = "Please choose programme, level and semester.";
+    return;
+  }
+
+  try {
+    await setDoc(doc(db, "students", currentUser.uid), {
+      programme: programme,
+      level: level,
+      semester: semester,
+      profileUpdatedAt: serverTimestamp()
+    }, { merge: true });
+    statusEl.style.color = "#1e4d8c";
+    statusEl.textContent = "Saved. You can change it any time.";
+  } catch (err) {
+    statusEl.style.color = "#e74c3c";
+    statusEl.textContent = err.message;
+  }
+});:root {
+  --navy: #0a1f44;
+  --blue: #1e4d8c;
+  --gold: #d4a017;
+  --cream: #fdf8ec;
+  --light: #f4f6fa;
+  --white: #ffffff;
+  --error: #e74c3c;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; }
+body { background: var(--light); color: #222; }
+img { max-width: 100%; display: block; }
+.hidden { display: none; }
+
+/* ---------- LOGIN PAGE ---------- */
+.auth-body {
+  background: var(--cream);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 18px;
+  position: relative;
+  overflow: hidden;
+}
+.auth-body::before,
+.auth-body::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  transform: rotate(45deg);
+}
+.auth-body::before {
+  top: -110px; right: -110px;
+  background: linear-gradient(135deg, var(--navy) 0 50%, var(--gold) 50% 100%);
+  opacity: 0.95;
+}
+.auth-body::after {
+  bottom: -110px; left: -110px;
+  background: linear-gradient(315deg, var(--navy) 0 50%, var(--gold) 50% 100%);
+  opacity: 0.95;
+}
+.auth-wrap { position: relative; z-index: 2; width: 100%; max-width: 420px; text-align: center; }
+.crest {
+  width: 110px; height: 130px; margin: 0 auto 14px;
+  background: url("../images/crest.png") center/contain no-repeat;
+}
+.crest-fallback {
+  width: 110px; height: 130px; margin: 0 auto 14px;
+  background: var(--navy);
+  border: 4px solid var(--gold);
+  border-radius: 0 0 55px 55px / 0 0 70px 70px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-weight: 800; font-size: 22px; letter-spacing: 1px;
+}
+.college-title { color: var(--navy); font-size: 19px; font-weight: 800; line-height: 1.3; margin-bottom: 6px; }
+.college-sub { color: var(--blue); font-size: 12px; font-weight: 700; letter-spacing: 1.4px; margin-bottom: 10px; }
+.notice {
+  background: var(--navy);
+  color: var(--gold);
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.auth-card {
+  background: var(--white);
+  border-radius: 18px;
+  padding: 22px 20px 24px;
+  box-shadow: 0 14px 40px rgba(10, 31, 68, 0.18);
+  border-top: 5px solid var(--gold);
+}
+.auth-tabs { display: flex; gap: 10px; margin-bottom: 18px; }
+.auth-tabs button {
+  flex: 1; background: transparent; border: none;
+  padding: 10px 4px; font-size: 15px; font-weight: 700;
+  color: #6b7280; border-bottom: 3px solid transparent; cursor: pointer;
+}
+.auth-tabs button.active { color: var(--navy); border-bottom-color: var(--gold); }
+.auth-form input {
+  width: 100%; padding: 13px; margin-bottom: 12px;
+  border: 1px solid #d6dbe4; border-radius: 10px;
+  font-size: 15px; background: #f9fbfe;
+}
+.auth-form input:focus { border-color: var(--blue); outline: none; background: var(--white); }
+.btn-gold, .btn-navy {
+  width: 100%; padding: 13px; font-weight: 800;
+  border: none; border-radius: 10px; font-size: 15px;
+  cursor: pointer; letter-spacing: 0.3px;
+}
+.btn-gold { background: var(--gold); color: var(--navy); }
+.btn-gold:hover { background: #b88a12; }
+.btn-navy { background: var(--navy); color: var(--gold); }
+.btn-navy:hover { background: var(--blue); }
+.error-msg { color: var(--error); font-size: 13px; margin-top: 8px; text-align: center; }
+.auth-footer { text-align: center; margin-top: 16px; font-size: 12px; color: #6b7280; }
+
+/* ---------- MAIN SITE ---------- */
+.main-header {
+  background: var(--navy); color: var(--white);
+  padding: 12px 16px; border-bottom: 4px solid var(--gold);
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 10px;
+}
+.brand-block { display: flex; align-items: center; gap: 10px; }
+.header-crest {
+  width: 42px; height: 48px;
+  background: url("../images/crest.png") center/contain no-repeat;
+  background-color: var(--navy);
+  border: 2px solid var(--gold);
+  border-radius: 0 0 20px 20px / 0 0 26px 26px;
+}
+.brand-name { color: var(--white); font-weight: 800; font-size: 14px; line-height: 1.25; }
+.brand-name small { display: block; color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-top: 2px; }
+.menu-btn {
+  background: transparent; color: var(--gold);
+  border: 2px solid var(--gold); border-radius: 8px;
+  padding: 6px 10px; font-size: 18px; font-weight: 800; cursor: pointer; line-height: 1;
+}
+.main-nav { width: 100%; display: none; flex-direction: column; gap: 6px; margin-top: 8px; }
+.main-nav.open { display: flex; }
+.main-nav a {
+  color: var(--white); text-decoration: none;
+  padding: 10px 12px; border-radius: 8px;
+  font-size: 14px; font-weight: 600; border: 1px solid transparent;
+}
+.main-nav a:hover { background: var(--blue); border-color: var(--gold); }
+@media (min-width: 720px) {
+  .menu-btn { display: none; }
+  .main-nav { display: flex !important; flex-direction: row; width: auto; margin-top: 0; }
+}
+
+.hero {
+  position: relative; min-height: 340px;
+  background: url("../images/hero.jpg") center/cover no-repeat, linear-gradient(135deg, var(--blue), var(--navy));
+  color: var(--white); display: flex; align-items: center; justify-content: center;
+  text-align: center; padding: 46px 18px; border-bottom: 4px solid var(--gold);
+}
+.hero::after { content: ""; position: absolute; inset: 0; background: rgba(10, 31, 68, 0.6); }
+.hero-inner { position: relative; z-index: 2; max-width: 640px; }
+.hero h1 { font-size: 26px; margin-bottom: 10px; line-height: 1.25; }
+.hero p { font-size: 15px; opacity: 0.95; margin-bottom: 18px; line-height: 1.55; }
+.hero-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.hero-buttons a {
+  display: inline-block; padding: 12px 22px; border-radius: 10px;
+  text-decoration: none; font-weight: 800; font-size: 14px;
+}
+.hero .btn-gold { width: auto; }
+.hero .btn-navy { width: auto; background: var(--navy); color: var(--white); border: 2px solid var(--gold); }
+.hero .btn-navy:hover { background: var(--blue); }
+
+.section { padding: 34px 18px; max-width: 820px; margin: 0 auto; }
+.section h2 {
+  color: var(--navy); font-size: 20px; margin-bottom: 14px;
+  border-bottom: 3px solid var(--gold); display: inline-block; padding-bottom: 4px;
+}
+.section p { font-size: 15px; line-height: 1.65; margin-bottom: 12px; color: #333; }
+
+.about-photo {
+  width: 100%; height: 180px; border-radius: 12px;
+  background: url("../images/building.jpg") center/cover no-repeat, linear-gradient(135deg, var(--blue), var(--navy));
+  margin-bottom: 14px; border: 3px solid var(--gold);
+}
+.vm-grid { display: grid; gap: 12px; margin-top: 12px; }
+.vm-card {
+  background: var(--white); border-radius: 12px; padding: 16px;
+  border-left: 5px solid var(--blue); box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+.vm-card h4 { color: var(--navy); margin-bottom: 6px; }
+.founder-box {
+  margin-top: 16px; background: var(--gold); color: var(--navy);
+  padding: 14px 16px; border-radius: 12px; font-weight: 800; text-align: center;
+}
+
+.lesson-grid { display: grid; gap: 14px; }
+.lesson-card {
+  background: var(--white); border-radius: 14px; overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-top: 4px solid var(--gold);
+}
+.lesson-card .thumb {
+  width: 100%; height: 130px;
+  background: url("../images/lesson-thumb.jpg") center/cover no-repeat, linear-gradient(135deg, var(--blue), var(--navy));
+}
+.lesson-card .body { padding: 14px 16px 18px; }
+.lesson-card h3 { color: var(--navy); font-size: 16px; margin-bottom: 6px; }
+.lesson-card .meta { font-size: 13px; color: #555; margin-bottom: 4px; }
+.lesson-card .meta strong { color: var(--navy); }
+.lesson-card a.open-btn {
+  display: inline-block; margin-top: 10px; background: var(--navy);
+  color: var(--gold); padding: 10px 16px; border-radius: 8px;
+  font-weight: 700; font-size: 13px; text-decoration: none;
+}
+.lesson-card a.open-btn:hover { background: var(--blue); }
+
+.reg-banner {
+  background: var(--navy); color: var(--white);
+  border-top: 4px solid var(--gold); border-bottom: 4px solid var(--gold);
+  padding: 26px 18px; text-align: center;
+}
+.reg-banner .cap { font-size: 34px; color: var(--gold); margin-bottom: 8px; }
+.reg-banner h3 { font-size: 19px; margin-bottom: 6px; }
+.reg-banner p { font-size: 14px; opacity: 0.9; margin-bottom: 14px; }
+.reg-banner a {
+  display: inline-block; background: var(--gold); color: var(--navy);
+  padding: 12px 24px; border-radius: 10px; font-weight: 800; text-decoration: none;
+}
+
+.contact-grid { display: grid; gap: 10px; }
+.contact-item {
+  background: var(--white); padding: 14px 16px; border-radius: 12px;
+  border-left: 5px solid var(--gold); box-shadow: 0 3px 10px rgba(0,0,0,0.06); font-size: 15px;
+}
+.contact-item strong { display: block; color: var(--navy); margin-bottom: 4px; }
+
+.profile-form { background: var(--white); padding: 20px 16px; border-radius: 14px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-top: 4px solid var(--gold); }
+.profile-form label { display: block; font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 6px; margin-top: 10px; }
+.profile-form select {
+  width: 100%; padding: 12px; border: 1px solid #d6dbe4;
+  border-radius: 10px; font-size: 15px; background: #f9fbfe; margin-bottom: 4px;
+}
+.profile-form select:focus { border-color: var(--blue); outline: none; background: var(--white); }
+.profile-form button { margin-top: 16px; }
+
+footer {
+  background: var(--navy); color: var(--white);
+  text-align: center; padding: 22px 16px; font-size: 13px;
+  border-top: 5px solid var(--gold);
+}
+footer .motto { color: var(--gold); font-weight: 700; margin: 6px 0; }
+footer .disclaimer { color: #f4c542; font-size: 12px; margin: 8px 0; opacity: 0.9; }
+
+.lesson-content {
+  max-width: 820px; margin: 0 auto; padding: 22px 18px 40px;
+  background: var(--white); line-height: 1.7;
+}
+.lesson-content h2 {
+  color: var(--navy); border-bottom: 3px solid var(--gold);
+  padding-bottom: 8px; margin-bottom: 20px; font-size: 19px;
+}
+.lesson-content h3 { color: var(--blue); margin-top: 26px; margin-bottom: 10px; font-size: 16px; }
+.lesson-content h4 { color: var(--navy); margin-top: 16px; font-size: 14px; }
+.lesson-content p { font-size: 15px; margin-bottom: 12px; }
+.lesson-content ul, .lesson-content ol { margin-left: 22px; margin-bottom: 16px; font-size: 15px; }
+.lesson-content li { margin-bottom: 6px; }
+.lesson-nav {
+  display: flex; justify-content: space-between; margin-top: 36px;
+  padding-top: 18px; border-top: 2px solid #e5e9f0; font-size: 14px; gap: 10px;
+}
+.lesson-nav a { color: var(--blue); font-weight: 700; text-decoration: none; }
+.lesson-nav span { color: #888; }<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lessons | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="register.html">Registration</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Lesson Library</h2>
+    <p>Choose a subject area to see its semesters and weekly study notes. Each lesson has clear explanations, worked examples, practice questions with answers, and recommended textbooks.</p>
+
+    <div class="lesson-grid">
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Electrical/Electronic Engineering — ND 1, First Semester</h3>
+          <div class="meta"><strong>Programme:</strong> ND 1</div>
+          <div class="meta"><strong>Semester:</strong> First</div>
+          <div class="meta"><strong>Status:</strong> Weeks 1, 2 and 3 available; more weeks coming</div>
+          <a class="open-btn" href="lessons/eee-nd1-sem1/index.html">Open Semester</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Umar Young Prof Online Polytechnic College</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="register.html">Registration</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+      <div class="contact-item"><strong>Email</strong>umaryoungprof@gmail.com</div>
+      <div class="contact-item"><strong>Location</strong>Nigeria</div>
+      <div class="contact-item"><strong>Founder</strong>Umar Salihu</div>
+    </div>
+  </section>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 1: The Atom and Electric Current | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 1: The Atom, Electric Current and Conductors</h2>
+
+    <h3>1. The Structure of the Atom</h3>
+    <p>Everything around you is made of atoms. An atom is the smallest particle of an element that still keeps the properties of that element. To understand electricity, you must understand what is inside an atom.</p>
+    <p>An atom has three main parts:</p>
+    <ul>
+      <li><strong>Protons</strong> — carry a positive charge (+) and sit in the centre (nucleus).</li>
+      <li><strong>Neutrons</strong> — have no charge (neutral) and also sit in the nucleus.</li>
+      <li><strong>Electrons</strong> — carry a negative charge (−) and move around the nucleus in shells or orbits.</li>
+    </ul>
+    <p>The nucleus is tightly packed and very heavy compared to the electrons. The electrons are light and can be pushed from one atom to another. <strong>Electricity is the movement of electrons.</strong></p>
+
+    <h3>2. Conventional Current vs Electron Flow</h3>
+    <p>This is one of the most important ideas in electrical engineering, and many students confuse it.</p>
+    <ul>
+      <li><strong>Electron flow</strong> is the actual movement of electrons. Electrons are negative, so they move from the negative terminal of a battery to the positive terminal.</li>
+      <li><strong>Conventional current</strong> is a rule that engineers agreed on before electrons were discovered. It assumes current flows from positive (+) to negative (−).</li>
+    </ul>
+    <p>So conventional current goes in the opposite direction to electron flow. In circuit diagrams and calculations, we always use conventional current unless stated otherwise.</p>
+
+    <h3>3. Conductors, Insulators and Semiconductors</h3>
+    <ul>
+      <li><strong>Conductors</strong> — allow electrons to move freely. Examples: copper, aluminium, silver, gold. Copper is the most common because it is cheap and conducts well.</li>
+      <li><strong>Insulators</strong> — hold their electrons tightly. Examples: rubber, plastic, glass, dry wood, air.</li>
+      <li><strong>Semiconductors</strong> — conduct only under certain conditions. Examples: silicon, germanium. They are the foundation of all modern electronics.</li>
+    </ul>
+
+    <h3>4. Electric Current</h3>
+    <p><strong>Electric current</strong> is the rate of flow of electric charge. If charge Q flows through a point in time t, then:</p>
+    <p><strong>I = Q / t</strong></p>
+    <p>Where: I = current in Amperes (A), Q = charge in Coulombs (C), t = time in seconds (s).</p>
+    <p>One Ampere means one Coulomb of charge passing a point every second.</p>
+
+    <h4>Worked Example 1</h4>
+    <p>A current of 2 A flows through a wire for 10 seconds. Calculate the charge that passed.</p>
+    <p><strong>Solution:</strong> I = 2 A, t = 10 s. Q = I × t = 2 × 10 = <strong>20 C</strong>.</p>
+
+    <h4>Worked Example 2</h4>
+    <p>If 60 C of charge flows through a lamp in 3 minutes, what is the current?</p>
+    <p><strong>Solution:</strong> First convert time: t = 3 × 60 = 180 s. I = Q / t = 60 / 180 = <strong>0.333 A</strong> (or 333 mA).</p>
+
+    <h3>5. Potential Difference (PD) and Electromotive Force (EMF)</h3>
+    <p><strong>Electromotive Force (EMF)</strong> is the energy supplied by a source (like a battery) to push charge around a circuit. It is measured in Volts (V).</p>
+    <p><strong>Potential Difference (PD)</strong> is the energy used by a component (like a resistor or bulb) as charge passes through it. It is also measured in Volts (V).</p>
+    <p>Think of EMF as the "push" from the battery, and PD as the "drop" across a component.</p>
+
+    <h3>6. Resistance</h3>
+    <p><strong>Resistance</strong> is the opposition to current flow. It is measured in Ohms (Ω). A high resistance means less current flows for the same voltage.</p>
+    <p>Resistance depends on: the material, the length of the conductor (longer = more resistance), the cross-sectional area (thicker = less resistance), and temperature.</p>
+
+    <h3>7. Multiples and Sub-multiples of Electrical Quantities</h3>
+    <ul>
+      <li>Mega (M) = 10⁶ = 1,000,000</li>
+      <li>Kilo (k) = 10³ = 1,000</li>
+      <li>Milli (m) = 10⁻³ = 0.001</li>
+      <li>Micro (µ) = 10⁻⁶ = 0.000001</li>
+    </ul>
+    <p>Example: 5 kΩ = 5,000 Ω. 20 mA = 0.02 A.</p>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>Define an atom and list its three main particles with their charges.</li>
+      <li>Explain the difference between conventional current and electron flow.</li>
+      <li>Classify the following as conductor, insulator or semiconductor: copper, rubber, silicon, aluminium, glass.</li>
+      <li>A current of 0.5 A flows for 4 minutes. Calculate the total charge.</li>
+      <li>Convert 3.5 kΩ to Ohms and 150 mA to Amperes.</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>An atom is the smallest particle of an element. Protons (+), neutrons (0), electrons (−).</li>
+      <li>Conventional current flows from positive to negative by convention. Electron flow is the actual movement of negative electrons from negative to positive.</li>
+      <li>Conductors: copper, aluminium. Insulators: rubber, glass. Semiconductor: silicon.</li>
+      <li>t = 4 × 60 = 240 s. Q = I × t = 0.5 × 240 = 120 C.</li>
+      <li>3.5 kΩ = 3,500 Ω. 150 mA = 0.15 A.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+      <li><em>Circuit Devices and Systems</em> by Smith</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <span>Previous: None (First Lesson)</span>
+      <a href="week2-ohm.html">Next: Ohm's Law and DC Circuits →</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 2: Ohm's Law and DC Circuits | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 2: Ohm's Law and DC Circuits</h2>
+
+    <h3>1. Ohm's Law</h3>
+    <p>Ohm's law states that the current flowing through a conductor is directly proportional to the potential difference across it, provided the temperature remains constant.</p>
+    <p><strong>V = I × R</strong></p>
+    <p>Where: V = voltage in Volts (V), I = current in Amperes (A), R = resistance in Ohms (Ω).</p>
+    <p>From this one equation, we can find any of the three quantities:</p>
+    <ul>
+      <li>I = V / R</li>
+      <li>R = V / I</li>
+      <li>V = I × R</li>
+    </ul>
+
+    <h4>Worked Example 1</h4>
+    <p>A 12 V battery is connected across a 4 Ω resistor. What current flows?</p>
+    <p><strong>Solution:</strong> I = V / R = 12 / 4 = <strong>3 A</strong>.</p>
+
+    <h4>Worked Example 2</h4>
+    <p>A current of 0.5 A flows through a resistor when 6 V is applied. Find the resistance.</p>
+    <p><strong>Solution:</strong> R = V / I = 6 / 0.5 = <strong>12 Ω</strong>.</p>
+
+    <h3>2. Resistors in Series</h3>
+    <p>When resistors are connected end to end in one path, they are in series. The same current flows through all of them, and the total voltage is the sum of the individual voltages.</p>
+    <p><strong>R<sub>total</sub> = R₁ + R₂ + R₃ + …</strong></p>
+
+    <h4>Worked Example 3</h4>
+    <p>Three resistors 2 Ω, 3 Ω and 5 Ω are connected in series across a 20 V supply. Find the total resistance and the current.</p>
+    <p><strong>Solution:</strong> R = 2 + 3 + 5 = 10 Ω. I = V / R = 20 / 10 = <strong>2 A</strong>.</p>
+    <p>Voltage across each resistor: V₁ = 2 × 2 = 4 V, V₂ = 3 × 2 = 6 V, V₃ = 5 × 2 = 10 V. Check: 4 + 6 + 10 = 20 V. Correct.</p>
+
+    <h3>3. Resistors in Parallel</h3>
+    <p>When resistors are connected across the same two points, they are in parallel. The same voltage is across all of them, and the total current is the sum of the individual currents.</p>
+    <p><strong>1 / R<sub>total</sub> = 1 / R₁ + 1 / R₂ + 1 / R₃ + …</strong></p>
+
+    <h4>Worked Example 4</h4>
+    <p>Two resistors 4 Ω and 6 Ω are connected in parallel. Find the total resistance.</p>
+    <p><strong>Solution:</strong> 1/R = 1/4 + 1/6 = 3/12 + 2/12 = 5/12. So R = 12/5 = <strong>2.4 Ω</strong>.</p>
+
+    <h4>Worked Example 5 (Two parallel resistors shortcut)</h4>
+    <p>For two resistors only, use R = (R₁ × R₂) / (R₁ + R₂). Using the same 4 Ω and 6 Ω: R = (4 × 6) / (4 + 6) = 24 / 10 = <strong>2.4 Ω</strong>. Same answer, faster.</p>
+
+    <h3>4. Series-Parallel Combination</h3>
+    <p>Many real circuits mix series and parallel parts. Break the circuit into simple groups, reduce each group to one equivalent resistance, then combine the results step by step.</p>
+
+    <h4>Worked Example 6</h4>
+    <p>Resistor R₁ = 6 Ω is in series with a parallel pair (R₂ = 4 Ω, R₃ = 12 Ω). The whole circuit is connected to a 24 V supply. Find the total current.</p>
+    <p><strong>Solution:</strong> First reduce the parallel pair: R<sub>23</sub> = (4 × 12) / (4 + 12) = 48 / 16 = 3 Ω. Then series: R<sub>total</sub> = 6 + 3 = 9 Ω. Total current I = 24 / 9 = <strong>2.67 A</strong>.</p>
+
+    <h3>5. Voltage Divider Rule</h3>
+    <p>When two or more resistors are in series, the voltage divides between them in proportion to their resistance. For two resistors in series:</p>
+    <p><strong>V₁ = V × R₁ / (R₁ + R₂)</strong></p>
+
+    <h4>Worked Example 7</h4>
+    <p>A 12 V supply is across a 3 Ω and a 1 Ω resistor in series. Find the voltage across each.</p>
+    <p><strong>Solution:</strong> V across 3 Ω = 12 × 3 / (3 + 1) = 36 / 4 = <strong>9 V</strong>. V across 1 Ω = 12 × 1 / 4 = <strong>3 V</strong>. Check: 9 + 3 = 12 V. Correct.</p>
+
+    <h3>6. Power in DC Circuits</h3>
+    <p>Electric power is the rate at which energy is converted. It is measured in Watts (W).</p>
+    <ul>
+      <li><strong>P = V × I</strong></li>
+      <li><strong>P = I² × R</strong></li>
+      <li><strong>P = V² / R</strong></li>
+    </ul>
+
+    <h4>Worked Example 8</h4>
+    <p>A bulb draws 0.5 A from a 240 V supply. What is its power?</p>
+    <p><strong>Solution:</strong> P = V × I = 240 × 0.5 = <strong>120 W</strong>.</p>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>State Ohm's law and write its formula.</li>
+      <li>A 9 V battery drives 1.5 A through a resistor. Find the resistance.</li>
+      <li>Three resistors 5 Ω, 10 Ω and 15 Ω are in series. Find the total resistance.</li>
+      <li>Two resistors 8 Ω and 8 Ω are in parallel. Find the total resistance.</li>
+      <li>A 10 Ω resistor is in series with a parallel pair of 20 Ω and 30 Ω. Find the total resistance.</li>
+      <li>Using the voltage divider rule, find the voltage across a 4 Ω resistor in series with a 6 Ω resistor across a 10 V supply.</li>
+      <li>A 60 W bulb runs on a 240 V supply. What current does it draw?</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>Current is directly proportional to voltage when temperature is constant. V = I × R.</li>
+      <li>R = V / I = 9 / 1.5 = 6 Ω.</li>
+      <li>R = 5 + 10 + 15 = 30 Ω.</li>
+      <li>R = (8 × 8) / (8 + 8) = 64 / 16 = 4 Ω.</li>
+      <li>Parallel pair: (20 × 30) / (20 + 30) = 600 / 50 = 12 Ω. Total = 10 + 12 = 22 Ω.</li>
+      <li>V = 10 × 4 / (4 + 6) = 40 / 10 = 4 V.</li>
+      <li>I = P / V = 60 / 240 = 0.25 A.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+      <li><em>Basic Electrical Engineering</em> by V. K. Mehta</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <a href="week1-atom.html">← Previous: Week 1 — The Atom and Electric Current</a>
+      <a href="week3-capacitors.html">Next: Week 3 — Capacitors and Capacitance →</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 3: Capacitors and Capacitance | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 3: Capacitors and Capacitance</h2>
+
+    <h3>1. What is a Capacitor?</h3>
+    <p>A capacitor is a device that stores electrical energy in the form of an electric field between two conducting plates separated by an insulating material called a <strong>dielectric</strong>. When a voltage is applied across the plates, charge builds up on them: one plate becomes positive, the other negative.</p>
+    <p>Capacitors are found in almost every electronic circuit: power supplies, filters, tuning circuits, timers and memory circuits.</p>
+
+    <h3>2. Capacitance</h3>
+    <p><strong>Capacitance</strong> is the ability of a capacitor to store charge per volt. Its symbol is C, and its unit is the <strong>Farad (F)</strong>.</p>
+    <p><strong>C = Q / V</strong></p>
+    <p>Where: C = capacitance in Farads (F), Q = charge in Coulombs (C), V = voltage in Volts (V).</p>
+    <p>One Farad is very large for practical circuits, so we usually use:</p>
+    <ul>
+      <li>Microfarad (µF) = 10⁻⁶ F</li>
+      <li>Nanofarad (nF) = 10⁻⁹ F</li>
+      <li>Picofarad (pF) = 10⁻¹² F</li>
+    </ul>
+
+    <h4>Worked Example 1</h4>
+    <p>A capacitor stores 20 µC of charge when 10 V is applied. Find its capacitance.</p>
+    <p><strong>Solution:</strong> Q = 20 × 10⁻⁶ C, V = 10 V. C = Q / V = 20 × 10⁻⁶ / 10 = 2 × 10⁻⁶ F = <strong>2 µF</strong>.</p>
+
+    <h3>3. Energy Stored in a Capacitor</h3>
+    <p>A charged capacitor stores energy. The energy is given by:</p>
+    <p><strong>E = ½ C V²</strong></p>
+    <p>Where: E = energy in Joules (J), C = capacitance in Farads (F), V = voltage in Volts (V).</p>
+
+    <h4>Worked Example 2</h4>
+    <p>Find the energy stored in a 10 µF capacitor charged to 100 V.</p>
+    <p><strong>Solution:</strong> E = ½ × 10 × 10⁻⁶ × (100)² = ½ × 10 × 10⁻⁶ × 10,000 = <strong>0.05 J</strong>.</p>
+
+    <h3>4. Capacitors in Series</h3>
+    <p>When capacitors are connected end to end, the total capacitance is less than the smallest one. The formula is:</p>
+    <p><strong>1 / C<sub>total</sub> = 1 / C₁ + 1 / C₂ + 1 / C₃ + …</strong></p>
+    <p>For two capacitors: C<sub>total</sub> = (C₁ × C₂) / (C₁ + C₂).</p>
+
+    <h4>Worked Example 3</h4>
+    <p>Two capacitors, 4 µF and 6 µF, are connected in series. Find the total capacitance.</p>
+    <p><strong>Solution:</strong> C = (4 × 6) / (4 + 6) = 24 / 10 = <strong>2.4 µF</strong>.</p>
+
+    <h3>5. Capacitors in Parallel</h3>
+    <p>When capacitors are connected across the same two points, their capacitances add directly:</p>
+    <p><strong>C<sub>total</sub> = C₁ + C₂ + C₃ + …</strong></p>
+
+    <h4>Worked Example 4</h4>
+    <p>Three capacitors, 2 µF, 4 µF and 6 µF, are connected in parallel. Find the total capacitance.</p>
+    <p><strong>Solution:</strong> C = 2 + 4 + 6 = <strong>12 µF</strong>.</p>
+
+    <h3>6. Types of Capacitor</h3>
+    <ul>
+      <li><strong>Ceramic capacitor</strong> — small, cheap, used in high-frequency circuits. Values are usually in pF or nF.</li>
+      <li><strong>Electrolytic capacitor</strong> — larger capacitance, polarised (has + and − terminals), used in power supplies and filters. Must be connected the right way round.</li>
+      <li><strong>Film capacitor</strong> — stable and reliable, used in timing and filter circuits.</li>
+      <li><strong>Variable capacitor</strong> — capacitance can be adjusted, used in radio tuning.</li>
+    </ul>
+
+    <h3>7. Capacitor in DC and AC Circuits</h3>
+    <ul>
+      <li>In a <strong>DC circuit</strong>, a capacitor charges up and then blocks further current. Once fully charged, it behaves like an open circuit.</li>
+      <li>In an <strong>AC circuit</strong>, the capacitor keeps charging and discharging as the voltage changes direction. It allows AC to pass while blocking DC.</li>
+      <li>The opposition a capacitor offers to AC is called <strong>capacitive reactance</strong>, X<sub>C</sub> = 1 / (2πfC), measured in Ohms.</li>
+    </ul>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>Define capacitance and state its unit.</li>
+      <li>A 5 µF capacitor is charged to 20 V. Find the charge stored.</li>
+      <li>Find the energy stored in a 2 µF capacitor charged to 50 V.</li>
+      <li>Two capacitors, 3 µF and 6 µF, are connected in series. Find the total capacitance.</li>
+      <li>Three capacitors, 1 µF, 2 µF and 3 µF, are connected in parallel. Find the total capacitance.</li>
+      <li>Explain why a capacitor blocks DC but allows AC.</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>Capacitance is the ability of a capacitor to store charge per volt. It is measured in Farads (F).</li>
+      <li>Q = C × V = 5 × 10⁻⁶ × 20 = 100 × 10⁻⁶ C = 100 µC.</li>
+      <li>E = ½ × 2 × 10⁻⁶ × (50)² = ½ × 2 × 10⁻⁶ × 2500 = 2.5 × 10⁻³ J = 0.0025 J.</li>
+      <li>C = (3 × 6) / (3 + 6) = 18 / 9 = 2 µF.</li>
+      <li>C = 1 + 2 + 3 = 6 µF.</li>
+      <li>In DC, the capacitor charges once and then no further current flows. In AC, the changing voltage continuously reverses the charge and discharge, so current keeps flowing through the circuit.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes</li>
+      <li><em>Basic Electrical Engineering</em> by V. K. Mehta</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <a href="week2-ohm.html">← Previous: Week 2 — Ohm's Law and DC Circuits</a>
+      <a href="week4-magnetism.html">Next: Week 4 — Magnetism and Electromagnetic Induction →</a>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 4: Magnetism and Electromagnetic Induction | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 4: Magnetism and Electromagnetic Induction</h2>
+
+    <h3>1. What is Magnetism?</h3>
+    <p>Magnetism is a force that acts on moving charges and on certain materials. Every magnet has two poles: a <strong>North (N)</strong> pole and a <strong>South (S)</strong> pole. Like poles repel (N–N or S–S), and unlike poles attract (N–S).</p>
+    <p>Magnetic poles always come in pairs. If you cut a magnet in half, you do not get a separate N and S; you get two smaller magnets, each with both poles.</p>
+
+    <h3>2. Magnetic Field and Flux</h3>
+    <p>The region around a magnet where its force can be felt is called the <strong>magnetic field</strong>. We draw it using imaginary lines called <strong>magnetic field lines</strong> or <strong>lines of flux</strong>. By convention, field lines point from North to South outside the magnet and from South to North inside it.</p>
+    <ul>
+      <li><strong>Magnetic flux (Φ)</strong> is the total number of field lines passing through an area. Unit: Webers (Wb).</li>
+      <li><strong>Magnetic flux density (B)</strong> is the flux per unit area. Unit: Tesla (T). <strong>B = Φ / A</strong>.</li>
+    </ul>
+
+    <h4>Worked Example 1</h4>
+    <p>A magnetic flux of 0.02 Wb passes through an area of 0.4 m². Find the flux density.</p>
+    <p><strong>Solution:</strong> B = Φ / A = 0.02 / 0.4 = <strong>0.05 T</strong>.</p>
+
+    <h3>3. Magnetic Effect of an Electric Current</h3>
+    <p>In 1820, Oersted discovered that a current-carrying conductor produces a magnetic field around itself. This is the principle behind electromagnets, motors, transformers and relays.</p>
+    <ul>
+      <li>A straight wire carrying current produces circular field lines around it. The direction is given by the <strong>right-hand grip rule</strong>: point your right thumb in the direction of current, and your curled fingers show the field direction.</li>
+      <li>A coil of wire (solenoid) carrying current behaves like a bar magnet, with a North and a South pole.</li>
+    </ul>
+
+    <h3>4. Electromagnets</h3>
+    <p>An electromagnet is a coil of wire wound around a soft iron core. When current flows, the core becomes magnetised. When current stops, it loses most of its magnetism.</p>
+    <p>Uses: electric bells, relays, lifting magnets in scrap yards, loudspeakers, magnetic separators.</p>
+    <p>Strength of an electromagnet increases with:</p>
+    <ul>
+      <li>More current</li>
+      <li>More turns of wire</li>
+      <li>A better core material (soft iron)</li>
+    </ul>
+
+    <h3>5. Force on a Current-Carrying Conductor in a Magnetic Field</h3>
+    <p>When a current-carrying conductor is placed in a magnetic field, it experiences a force. This is the principle of the electric motor.</p>
+    <p><strong>F = B × I × L</strong></p>
+    <p>Where: F = force in Newtons (N), B = flux density in Tesla (T), I = current in Amperes (A), L = length of conductor in the field in metres (m).</p>
+    <p>The direction of the force is given by <strong>Fleming's left-hand rule</strong>: point your first finger in the direction of field (N to S), second finger in the direction of current, and your thumb shows the direction of motion (force).</p>
+
+    <h4>Worked Example 2</h4>
+    <p>A conductor of length 0.2 m carries 3 A in a field of 0.5 T. Find the force.</p>
+    <p><strong>Solution:</strong> F = B × I × L = 0.5 × 3 × 0.2 = <strong>0.3 N</strong>.</p>
+
+    <h3>6. Electromagnetic Induction</h3>
+    <p>Faraday discovered that when a conductor moves through a magnetic field, or when the magnetic field around a conductor changes, an EMF is induced in the conductor. If the conductor is part of a closed circuit, a current flows. This is called <strong>electromagnetic induction</strong>.</p>
+    <p>Key ideas:</p>
+    <ul>
+      <li>The induced EMF depends on the rate of change of magnetic flux.</li>
+      <li>The direction of the induced current is given by <strong>Lenz's law</strong>: the induced current always opposes the change that causes it.</li>
+      <li>The direction is also given by <strong>Fleming's right-hand rule</strong>: first finger = field, second finger = induced current, thumb = motion.</li>
+    </ul>
+
+    <h3>7. Applications of Electromagnetic Induction</h3>
+    <ul>
+      <li><strong>AC generator (alternator)</strong> — converts mechanical energy into electrical energy by rotating a coil in a magnetic field.</li>
+      <li><strong>Transformer</strong> — changes AC voltage from one level to another using mutual induction between two coils.</li>
+      <li><strong>Induction motor</strong> — uses rotating magnetic fields to turn a rotor.</li>
+      <li><strong>Microphone and loudspeaker</strong> — convert between sound and electrical signals using a coil in a magnetic field.</li>
+    </ul>
+
+    <h3>8. Transformer (Introduction)</h3>
+    <p>A transformer has a primary coil and a secondary coil on a common iron core. It works on mutual induction and only works with AC.</p>
+    <p><strong>V<sub>s</sub> / V<sub>p</sub> = N<sub>s</sub> / N<sub>p</sub></strong></p>
+    <p>Where: V<sub>p</sub> and V<sub>s</sub> are primary and secondary voltages, N<sub>p</sub> and N<sub>s</sub> are primary and secondary turns.</p>
+    <ul>
+      <li>Step-up transformer: N<sub>s</sub> &gt; N<sub>p</sub> (increases voltage).</li>
+      <li>Step-down transformer: N<sub>s</sub> &lt; N<sub>p</sub> (decreases voltage).</li>
+    </ul>
+
+    <h4>Worked Example 3</h4>
+    <p>A transformer has 200 primary turns and 1000 secondary turns. The primary voltage is 240 V. Find the secondary voltage.</p>
+    <p><strong>Solution:</strong> V<sub>s</sub> = V<sub>p</sub> × (N<sub>s</sub> / N<sub>p</sub>) = 240 × (1000 / 200) = 240 × 5 = <strong>1200 V</strong>.</p>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>State the two laws of magnetism about poles.</li>
+      <li>Define magnetic flux and magnetic flux density, and state their units.</li>
+      <li>A flux of 0.05 Wb passes through an area of 0.25 m². Find the flux density.</li>
+      <li>A conductor 0.5 m long carries 4 A in a 0.4 T field. Find the force on it.</li>
+      <li>State Lenz's law.</li>
+      <li>A transformer with 500 primary turns and 50 secondary turns is connected to 240 V. Find the secondary voltage. Is it step-up or step-down?</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>Like poles repel; unlike poles attract.</li>
+      <li>Magnetic flux is the total number of field lines through an area, in Webers (Wb). Magnetic flux density is flux per unit area, in Tesla (T).</li>
+      <li>B = 0.05 / 0.25 = 0.2 T.</li>
+      <li>F = 0.4 × 4 × 0.5 = 0.8 N.</li>
+      <li>The induced current always flows in a direction that opposes the change that produced it.</li>
+      <li>V<sub>s</sub> = 240 × (50 / 500) = 24 V. It is a step-down transformer.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes</li>
+      <li><em>Basic Electrical Engineering</em> by V. K. Mehta</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+      <li><em>Physics for Technicians</em> by Nelkon and Parker</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <a href="week3-capacitors.html">← Previous: Week 3 — Capacitors and Capacitance</a>
+      <span>Next: Week 5 — coming in the following stage</span>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EEC 114 — ND1 First Semester Index</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="../../lessons.html">Lessons</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Electrical Engineering Science I — EEC 114</h2>
+    <p>Study notes for Electrical/Electronic Engineering, ND 1, First Semester. For personal study support only. We do not award certificates. More weeks are added one at a time.</p>
+
+    <div class="lesson-grid">
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Week 1 — The Atom, Electric Current and Conductors</h3>
+          <div class="meta"><strong>Topics:</strong> Atom structure, current vs electron flow, conductors/insulators/semiconductors, current, PD, EMF, resistance, prefixes.</div>
+          <a class="open-btn" href="week1-atom.html">Open Lesson</a>
+        </div>
+      </div>
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Week 2 — Ohm's Law and DC Circuits</h3>
+          <div class="meta"><strong>Topics:</strong> Ohm's law, series and parallel resistors, voltage divider, power, worked problems.</div>
+          <a class="open-btn" href="week2-ohm.html">Open Lesson</a>
+        </div>
+      </div>
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Week 3 — Capacitors and Capacitance</h3>
+          <div class="meta"><strong>Topics:</strong> Capacitance, energy stored, capacitors in series and parallel, types, DC and AC behaviour.</div>
+          <a class="open-btn" href="week3-capacitors.html">Open Lesson</a>
+        </div>
+      </div>
+      <div class="lesson-card">
+        <div class="thumb"></div>
+        <div class="body">
+          <h3>Week 4 — Magnetism and Electromagnetic Induction</h3>
+          <div class="meta"><strong>Topics:</strong> Magnets, magnetic flux and flux density, electromagnets, force on a conductor, induction, transformers.</div>
+          <a class="open-btn" href="week4-magnetism.html">Open Lesson</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 5: DC Machines — Generators and Motors | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 5: DC Machines — Generators and Motors</h2>
+
+    <h3>1. What is a DC Machine?</h3>
+    <p>A DC machine is an electrical machine that works with direct current. The same machine can work as a <strong>generator</strong> (converting mechanical energy into electrical energy) or as a <strong>motor</strong> (converting electrical energy into mechanical energy). The difference is the direction of energy flow, not the construction.</p>
+    <p>Main parts of a DC machine:</p>
+    <ul>
+      <li><strong>Stator (field system)</strong> — produces the main magnetic field. It has poles with field windings.</li>
+      <li><strong>Rotor (armature)</strong> — the rotating part. It carries conductors in which EMF is induced or on which force is produced.</li>
+      <li><strong>Commutator</strong> — a split ring of copper segments on the armature shaft. It reverses connections as the armature rotates.</li>
+      <li><strong>Brushes</strong> — carbon blocks that press on the commutator and connect the rotating armature to the external circuit.</li>
+    </ul>
+
+    <h3>2. DC Generator — Principle of Operation</h3>
+    <p>A DC generator works on the principle of <strong>electromagnetic induction</strong>: when a conductor cuts magnetic flux, an EMF is induced in it. The direction of the induced EMF is given by <strong>Fleming's right-hand rule</strong>.</p>
+    <p>When the armature is rotated by an external prime mover (engine, turbine, or motor), the armature conductors cut the field flux. An alternating EMF is induced in the armature conductors. The <strong>commutator acts as a mechanical rectifier</strong>, reversing the connections every half cycle so that the output at the brushes is unidirectional (DC)[citation:4].</p>
+
+    <h3>3. EMF Equation of a DC Generator</h3>
+    <p>The generated EMF depends on the flux per pole, the number of armature conductors, the speed, and the number of parallel paths.</p>
+    <p><strong>E = (Φ × Z × N / 60) × (P / A)</strong></p>
+    <p>Where:</p>
+    <ul>
+      <li>E = generated EMF in Volts (V)</li>
+      <li>Φ = flux per pole in Webers (Wb)</li>
+      <li>Z = total number of armature conductors</li>
+      <li>N = speed of armature in revolutions per minute (rpm)</li>
+      <li>P = number of poles</li>
+      <li>A = number of parallel paths in the armature</li>
+    </ul>
+    <p>For a <strong>lap winding</strong>: A = P. For a <strong>wave winding</strong>: A = 2[citation:10].</p>
+
+    <h4>Worked Example 1</h4>
+    <p>A 6-pole lap-wound DC generator has 720 conductors and a flux of 80 mWb per pole. It runs at 1000 rpm. Find the generated EMF.</p>
+    <p><strong>Solution:</strong> Φ = 80 × 10⁻³ Wb, Z = 720, N = 1000 rpm, P = 6, A = 6 (lap).</p>
+    <p>E = (0.08 × 720 × 1000 / 60) × (6 / 6) = (57,600 / 60) × 1 = <strong>960 V</strong>[citation:10].</p>
+
+    <h4>Worked Example 2</h4>
+    <p>A 4-pole wave-wound DC generator has 1020 conductors and a flux of 7 mWb per pole. It runs at 1500 rpm. Find the generated EMF.</p>
+    <p><strong>Solution:</strong> Φ = 0.007 Wb, Z = 1020, N = 1500 rpm, P = 4, A = 2 (wave).</p>
+    <p>E = (0.007 × 1020 × 1500 / 60) × (4 / 2) = (10,710 / 60) × 2 = 178.5 × 2 = <strong>357 V</strong>[citation:10].</p>
+
+    <h3>4. DC Motor — Principle of Operation</h3>
+    <p>A DC motor works on the principle that a <strong>current-carrying conductor in a magnetic field experiences a force</strong>. The direction of the force is given by <strong>Fleming's left-hand rule</strong>.</p>
+    <p>When DC is supplied to the armature through the brushes and commutator, current flows in the armature conductors. The interaction between this current and the field flux produces a force on each conductor. These forces form a couple that rotates the armature.</p>
+    <p>The <strong>commutator acts as a mechanical inverter</strong>: it reverses the current in the armature conductors every half rotation so that the torque always acts in the same direction[citation:4].</p>
+
+    <h3>5. Back EMF in a DC Motor</h3>
+    <p>When the armature of a DC motor rotates, it also cuts the magnetic field. By electromagnetic induction, an EMF is induced in the armature. This induced EMF <strong>opposes the applied voltage</strong> (Lenz's law) and is called <strong>back EMF</strong> (E<sub>b</sub>)[citation:11].</p>
+    <p>The voltage equation for a DC motor is:</p>
+    <p><strong>V = E<sub>b</sub> + I<sub>a</sub>R<sub>a</sub></strong></p>
+    <p>Where: V = applied voltage (V), E<sub>b</sub> = back EMF (V), I<sub>a</sub> = armature current (A), R<sub>a</sub> = armature resistance (Ω).</p>
+    <p>So: <strong>I<sub>a</sub> = (V − E<sub>b</sub>) / R<sub>a</sub></strong></p>
+    <p>At start, the motor is stationary, so E<sub>b</sub> = 0. The starting current is very high: I<sub>start</sub> = V / R<sub>a</sub>. This is why a starter is needed for large DC motors. As the motor speeds up, E<sub>b</sub> increases and the current falls to its normal running value[citation:5].</p>
+
+    <h4>Worked Example 3</h4>
+    <p>A 200 V DC motor has an armature resistance of 0.5 Ω. At full load, the armature current is 20 A. Find the back EMF.</p>
+    <p><strong>Solution:</strong> E<sub>b</sub> = V − I<sub>a</sub>R<sub>a</sub> = 200 − (20 × 0.5) = 200 − 10 = <strong>190 V</strong>.</p>
+
+    <h4>Worked Example 4</h4>
+    <p>For the motor in Example 3, find the starting current if connected directly to 200 V.</p>
+    <p><strong>Solution:</strong> I<sub>start</sub> = V / R<sub>a</sub> = 200 / 0.5 = <strong>400 A</strong>. This is 20 times the full-load current, showing why a starter is necessary.</p>
+
+    <h3>6. Torque of a DC Motor</h3>
+    <p>Torque is the turning effect of the motor. It depends on the flux, the armature current, and the machine constant.</p>
+    <p><strong>T = k × Φ × I<sub>a</sub></strong></p>
+    <p>Where: T = torque in Newton-metres (N·m), k = machine constant, Φ = flux per pole (Wb), I<sub>a</sub> = armature current (A).</p>
+    <p>For a given machine, torque is proportional to the product of flux and armature current.</p>
+
+    <h3>7. Types of DC Motor</h3>
+    <ul>
+      <li><strong>Shunt motor</strong> — field winding connected in parallel with the armature. Almost constant speed. Used for lathes, drills, fans.</li>
+      <li><strong>Series motor</strong> — field winding connected in series with the armature. High starting torque. Used for cranes, hoists, traction.</li>
+      <li><strong>Compound motor</strong> — has both series and shunt field windings. Combines features of both. Used for presses, elevators.</li>
+    </ul>
+
+    <h3>8. Speed Control of DC Motors</h3>
+    <p>From the back EMF equation E<sub>b</sub> = (Φ × Z × N / 60) × (P / A), speed N is proportional to E<sub>b</sub> / Φ. So speed can be controlled by:</p>
+    <ul>
+      <li><strong>Armature voltage control</strong> — varying the voltage applied to the armature. Used for speeds below normal.</li>
+      <li><strong>Field flux control</strong> — varying the field current (and hence flux). Used for speeds above normal.</li>
+      <li><strong>Armature resistance control</strong> — adding resistance in series with the armature. Simple but wasteful.</li>
+    </ul>
+
+    <h3>9. Losses and Efficiency</h3>
+    <p>No machine is 100% efficient. Losses in a DC machine include:</p>
+    <ul>
+      <li><strong>Copper losses</strong> — I²R losses in the armature and field windings.</li>
+      <li><strong>Iron losses</strong> — hysteresis and eddy current losses in the core.</li>
+      <li><strong>Mechanical losses</strong> — friction in bearings and windage (air resistance).</li>
+    </ul>
+    <p><strong>Efficiency = (Output power / Input power) × 100%</strong></p>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>State the principle of operation of a DC generator and a DC motor.</li>
+      <li>What is the function of the commutator in a DC generator? In a DC motor?</li>
+      <li>A 4-pole lap-wound DC generator has 600 conductors and a flux of 0.02 Wb per pole. It runs at 1200 rpm. Find the generated EMF.</li>
+      <li>A 220 V DC motor has an armature resistance of 0.4 Ω. At full load, the armature current is 30 A. Find the back EMF.</li>
+      <li>For the motor in Question 4, find the starting current if connected directly to 220 V.</li>
+      <li>Explain why a starter is needed for a DC motor.</li>
+      <li>List three types of DC motor and one application of each.</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>Generator: electromagnetic induction (conductor cutting flux). Motor: force on a current-carrying conductor in a magnetic field.</li>
+      <li>Generator: acts as a mechanical rectifier, converting alternating armature EMF to unidirectional output. Motor: acts as a mechanical inverter, reversing armature current every half cycle to keep torque in one direction.</li>
+      <li>Φ = 0.02 Wb, Z = 600, N = 1200 rpm, P = 4, A = 4 (lap). E = (0.02 × 600 × 1200 / 60) × (4/4) = (14,400 / 60) × 1 = 240 V.</li>
+      <li>E<sub>b</sub> = V − I<sub>a</sub>R<sub>a</sub> = 220 − (30 × 0.4) = 220 − 12 = 208 V.</li>
+      <li>I<sub>start</sub> = V / R<sub>a</sub> = 220 / 0.4 = 550 A.</li>
+      <li>At start, back EMF is zero, so current is limited only by armature resistance. This current is many times the full-load current and can damage the armature. A starter limits the starting current.</li>
+      <li>Shunt motor: lathe, drill. Series motor: crane, hoist. Compound motor: elevator, press.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes (ND level)</li>
+      <li><em>Direct Current Machine</em> by M.G. Say and E.O. Taylor</li>
+      <li><em>Electrical Machinery</em> by Fitzgerald and Kuo</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <a href="week4-magnetism.html">← Previous: Week 4 — Magnetism and Electromagnetic Induction</a>
+      <span>Next: Week 6 — coming in the following stage</span>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 6: Alternating Current Theory | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 6: Alternating Current Theory</h2>
+
+    <h3>1. What is Alternating Current?</h3>
+    <p>Direct current (DC) flows in one direction only. <strong>Alternating current (AC)</strong> changes its magnitude and direction periodically. In Nigeria and most of the world, the supply is AC at 50 Hz (50 cycles per second).</p>
+    <p>AC is used for power distribution because it can be easily stepped up or down using transformers, which reduces losses over long distances.</p>
+
+    <h3>2. The AC Waveform</h3>
+    <p>The most common AC waveform is the <strong>sine wave</strong>. One complete sine wave is called a <strong>cycle</strong>. The key terms are:</p>
+    <ul>
+      <li><strong>Cycle</strong> — one complete set of positive and negative values.</li>
+      <li><strong>Time period (T)</strong> — the time taken to complete one cycle, in seconds (s).</li>
+      <li><strong>Frequency (f)</strong> — the number of cycles per second, in Hertz (Hz). <strong>f = 1 / T</strong>.</li>
+      <li><strong>Amplitude (peak value)</strong> — the maximum value reached by the waveform, either positive or negative.</li>
+      <li><strong>Instantaneous value</strong> — the value at any particular instant.</li>
+      <li><strong>Alternation</strong> — one half of a cycle (one positive half or one negative half).</li>
+    </ul>
+
+    <h4>Worked Example 1</h4>
+    <p>A sine wave has a period of 0.02 s. Find its frequency.</p>
+    <p><strong>Solution:</strong> f = 1 / T = 1 / 0.02 = <strong>50 Hz</strong>.</p>
+
+    <h4>Worked Example 2</h4>
+    <p>A 60 Hz AC supply has a peak voltage of 340 V. Find the time period.</p>
+    <p><strong>Solution:</strong> T = 1 / f = 1 / 60 = <strong>0.0167 s</strong> (16.7 ms).</p>
+
+    <h3>3. Peak, Average and RMS Values</h3>
+    <p>Because AC changes constantly, we need special values to describe it.</p>
+    <ul>
+      <li><strong>Peak value (V<sub>m</sub> or I<sub>m</sub>)</strong> — the maximum value.</li>
+      <li><strong>Average value</strong> — the average over one half cycle. For a sine wave: V<sub>avg</sub> = 0.637 × V<sub>m</sub>.</li>
+      <li><strong>RMS value (root mean square)</strong> — the effective value. It is the DC value that would produce the same heating effect. For a sine wave: <strong>V<sub>rms</sub> = V<sub>m</sub> / √2 = 0.707 × V<sub>m</sub></strong>.</li>
+    </ul>
+    <p>When we say "240 V AC" in Nigeria, that is the RMS value. The peak value is 240 × √2 ≈ 339 V.</p>
+    <p><strong>Form factor = V<sub>rms</sub> / V<sub>avg</sub> = 1.11</strong> (for a sine wave).</p>
+    <p><strong>Peak factor = V<sub>m</sub> / V<sub>rms</sub> = 1.414</strong> (for a sine wave).</p>
+
+    <h4>Worked Example 3</h4>
+    <p>An AC voltage has a peak value of 200 V. Find its RMS value.</p>
+    <p><strong>Solution:</strong> V<sub>rms</sub> = 200 / √2 = 200 / 1.414 = <strong>141.4 V</strong>.</p>
+
+    <h4>Worked Example 4</h4>
+    <p>A 240 V RMS supply feeds a heater. Find the peak voltage.</p>
+    <p><strong>Solution:</strong> V<sub>m</sub> = V<sub>rms</sub> × √2 = 240 × 1.414 = <strong>339.4 V</strong>.</p>
+
+    <h3>4. Phase and Phase Difference</h3>
+    <p><strong>Phase</strong> is the fraction of a cycle that has elapsed since the waveform last passed through zero. Two waveforms can be <strong>in phase</strong> (they reach their peaks at the same time) or <strong>out of phase</strong> (one leads or lags the other).</p>
+    <p>Phase difference is usually measured in degrees or radians. One complete cycle = 360° or 2π radians.</p>
+    <p>If voltage and current are in phase, the power factor is 1 (unity). If they are out of phase, the power factor is less than 1.</p>
+
+    <h3>5. Reactance and Impedance</h3>
+    <p>In AC circuits, components oppose current in different ways:</p>
+    <ul>
+      <li><strong>Resistance (R)</strong> — opposes current in both AC and DC. Unit: Ohms (Ω).</li>
+      <li><strong>Inductive reactance (X<sub>L</sub>)</strong> — opposition from an inductor. <strong>X<sub>L</sub> = 2πfL</strong>, where L is inductance in Henrys (H).</li>
+      <li><strong>Capacitive reactance (X<sub>C</sub>)</strong> — opposition from a capacitor. <strong>X<sub>C</sub> = 1 / (2πfC)</strong>, where C is capacitance in Farads (F).</li>
+    </ul>
+    <p><strong>Impedance (Z)</strong> is the total opposition to AC current, combining resistance and reactance. It is measured in Ohms (Ω).</p>
+    <p>For a series R-L circuit: <strong>Z = √(R² + X<sub>L</sub>²)</strong></p>
+    <p>For a series R-C circuit: <strong>Z = √(R² + X<sub>C</sub>²)</strong></p>
+    <p>For a series R-L-C circuit: <strong>Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²)</strong></p>
+
+    <h4>Worked Example 5</h4>
+    <p>An inductor of 0.2 H is connected to a 50 Hz supply. Find its inductive reactance.</p>
+    <p><strong>Solution:</strong> X<sub>L</sub> = 2πfL = 2 × 3.142 × 50 × 0.2 = <strong>62.8 Ω</strong>.</p>
+
+    <h4>Worked Example 6</h4>
+    <p>A capacitor of 100 µF is connected to a 50 Hz supply. Find its capacitive reactance.</p>
+    <p><strong>Solution:</strong> X<sub>C</sub> = 1 / (2πfC) = 1 / (2 × 3.142 × 50 × 100 × 10⁻⁶) = 1 / 0.03142 = <strong>31.8 Ω</strong>.</p>
+
+    <h4>Worked Example 7</h4>
+    <p>A resistor of 30 Ω is in series with an inductive reactance of 40 Ω. Find the impedance.</p>
+    <p><strong>Solution:</strong> Z = √(30² + 40²) = √(900 + 1600) = √2500 = <strong>50 Ω</strong>.</p>
+
+    <h3>6. Power in AC Circuits</h3>
+    <p>In AC circuits, power depends on the phase difference between voltage and current.</p>
+    <ul>
+      <li><strong>True power (P)</strong> — the actual power used, in Watts (W). <strong>P = V<sub>rms</sub> × I<sub>rms</sub> × cos φ</strong>.</li>
+      <li><strong>Apparent power (S)</strong> — the product of RMS voltage and current, in Volt-Amperes (VA). <strong>S = V<sub>rms</sub> × I<sub>rms</sub></strong>.</li>
+      <li><strong>Reactive power (Q)</strong> — power that oscillates between source and load, in Volt-Amperes Reactive (VAR). <strong>Q = V<sub>rms</sub> × I<sub>rms</sub> × sin φ</strong>.</li>
+    </ul>
+    <p><strong>Power factor (pf) = cos φ = True power / Apparent power = P / S</strong></p>
+    <p>A low power factor means more current is needed for the same useful power, which wastes energy. Industrial loads often use capacitors to improve power factor.</p>
+
+    <h4>Worked Example 8</h4>
+    <p>A 240 V RMS supply delivers 5 A RMS to a load with a power factor of 0.8. Find the true power.</p>
+    <p><strong>Solution:</strong> P = V × I × cos φ = 240 × 5 × 0.8 = <strong>960 W</strong>.</p>
+
+    <h3>7. Series R-L-C Circuit</h3>
+    <p>When a resistor, inductor and capacitor are in series, the total impedance depends on the difference between X<sub>L</sub> and X<sub>C</sub>.</p>
+    <p><strong>Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²)</strong></p>
+    <p>The phase angle φ is given by: <strong>tan φ = (X<sub>L</sub> − X<sub>C</sub>) / R</strong>.</p>
+    <ul>
+      <li>If X<sub>L</sub> &gt; X<sub>C</sub>, the circuit is inductive (current lags voltage).</li>
+      <li>If X<sub>C</sub> &gt; X<sub>L</sub>, the circuit is capacitive (current leads voltage).</li>
+      <li>If X<sub>L</sub> = X<sub>C</sub>, the circuit is at <strong>resonance</strong>. Impedance is minimum (Z = R), and current is maximum.</li>
+    </ul>
+
+    <h4>Worked Example 9</h4>
+    <p>A series circuit has R = 20 Ω, X<sub>L</sub> = 50 Ω and X<sub>C</sub> = 30 Ω. Find the impedance and phase angle.</p>
+    <p><strong>Solution:</strong> Z = √(20² + (50 − 30)²) = √(400 + 400) = √800 = <strong>28.3 Ω</strong>.</p>
+    <p>tan φ = (50 − 30) / 20 = 20 / 20 = 1. So φ = 45°. The circuit is inductive (current lags voltage by 45°).</p>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>Define alternating current and state one advantage of AC over DC.</li>
+      <li>A sine wave has a frequency of 100 Hz. Find its time period.</li>
+      <li>An AC voltage has a peak value of 150 V. Find its RMS value.</li>
+      <li>A 120 V RMS supply has a peak value of how much?</li>
+      <li>An inductor of 0.5 H is connected to a 50 Hz supply. Find X<sub>L</sub>.</li>
+      <li>A capacitor of 50 µF is connected to a 50 Hz supply. Find X<sub>C</sub>.</li>
+      <li>A series circuit has R = 12 Ω and X<sub>L</sub> = 16 Ω. Find Z.</li>
+      <li>A load draws 10 A at 240 V with a power factor of 0.6. Find the true power.</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>AC changes magnitude and direction periodically. Advantage: can be stepped up/down by transformers for efficient transmission.</li>
+      <li>T = 1 / f = 1 / 100 = 0.01 s.</li>
+      <li>V<sub>rms</sub> = 150 / √2 = 150 / 1.414 = 106.1 V.</li>
+      <li>V<sub>m</sub> = 120 × √2 = 120 × 1.414 = 169.7 V.</li>
+      <li>X<sub>L</sub> = 2πfL = 2 × 3.142 × 50 × 0.5 = 157.1 Ω.</li>
+      <li>X<sub>C</sub> = 1 / (2πfC) = 1 / (2 × 3.142 × 50 × 50 × 10⁻⁶) = 1 / 0.01571 = 63.7 Ω.</li>
+      <li>Z = √(12² + 16²) = √(144 + 256) = √400 = 20 Ω.</li>
+      <li>P = 240 × 10 × 0.6 = 1440 W.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes (ND level)</li>
+      <li><em>Basic Electrical Engineering</em> by V. K. Mehta</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+      <li><em>Electric Machinery</em> by A.E. Fitzgerald, Charles Kingsley Jr. and Stephen D. Umans</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <a href="week5-dc-machines.html">← Previous: Week 5 — DC Machines: Generators and Motors</a>
+      <span>Next: Week 7 — coming in the following stage</span>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 7: Transformers in Detail | EEC 114</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="brand-block">
+      <div class="header-crest"></div>
+      <div class="brand-name">Umar Young Prof <small>Online Polytechnic College</small></div>
+    </div>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a href="../../home.html">Home</a>
+      <a href="index.html">Semester Index</a>
+      <a href="#" onclick="logout(); return false;">Logout</a>
+    </nav>
+  </header>
+
+  <main class="lesson-content">
+    <h2>Week 7: Transformers in Detail</h2>
+
+    <h3>1. What is a Transformer?</h3>
+    <p>A transformer is a static (no moving parts) electrical device that transfers electrical energy from one alternating-current circuit to another, either increasing or decreasing the voltage. It works on the principle of <strong>mutual electromagnetic induction</strong>.</p>
+    <p>A transformer has two coils wound on a common magnetic core:</p>
+    <ul>
+      <li><strong>Primary winding</strong> — the coil connected to the input supply.</li>
+      <li><strong>Secondary winding</strong> — the coil connected to the load.</li>
+    </ul>
+    <p>When an alternating voltage is applied to the primary, an alternating current flows and sets up a changing magnetic flux in the core. This changing flux links the secondary winding and induces an EMF in it. If the secondary is connected to a load, current flows.</p>
+    <p>A transformer <strong>cannot work on steady DC</strong>. Direct current produces a constant flux, and a constant flux does not induce any EMF in the secondary [citation:1].</p>
+
+    <h3>2. The Turns Ratio and Voltage Ratio</h3>
+    <p>For an ideal transformer (no losses), the ratio of secondary voltage to primary voltage is equal to the ratio of secondary turns to primary turns:</p>
+    <p><strong>V<sub>s</sub> / V<sub>p</sub> = N<sub>s</sub> / N<sub>p</sub></strong></p>
+    <p>Where: V<sub>p</sub> = primary voltage (V), V<sub>s</sub> = secondary voltage (V), N<sub>p</sub> = primary turns, N<sub>s</sub> = secondary turns.</p>
+    <p>This is called the <strong>transformation ratio</strong> (k).</p>
+    <ul>
+      <li>If N<sub>s</sub> &gt; N<sub>p</sub>, the transformer is <strong>step-up</strong> (voltage increases).</li>
+      <li>If N<sub>s</sub> &lt; N<sub>p</sub>, the transformer is <strong>step-down</strong> (voltage decreases).</li>
+      <li>If N<sub>s</sub> = N<sub>p</sub>, the transformer is an <strong>isolation transformer</strong> (same voltage).</li>
+    </ul>
+
+    <h4>Worked Example 1</h4>
+    <p>A transformer has 400 primary turns and 100 secondary turns. The primary voltage is 240 V. Find the secondary voltage.</p>
+    <p><strong>Solution:</strong> V<sub>s</sub> = V<sub>p</sub> × (N<sub>s</sub> / N<sub>p</sub>) = 240 × (100 / 400) = 240 × 0.25 = <strong>60 V</strong>. This is a step-down transformer.</p>
+
+    <h4>Worked Example 2</h4>
+    <p>A step-up transformer has a turns ratio of 1:5. If the primary voltage is 120 V, find the secondary voltage.</p>
+    <p><strong>Solution:</strong> V<sub>s</sub> = 120 × 5 = <strong>600 V</strong>.</p>
+
+    <h3>3. The EMF Equation of a Transformer</h3>
+    <p>The RMS value of the EMF induced in a winding is given by:</p>
+    <p><strong>E = 4.44 × f × Φ<sub>m</sub> × N</strong></p>
+    <p>Where: E = induced EMF in Volts (V), f = supply frequency in Hertz (Hz), Φ<sub>m</sub> = maximum flux in the core in Webers (Wb), N = number of turns in the winding [citation:3].</p>
+    <p>So for the primary: E<sub>p</sub> = 4.44 × f × Φ<sub>m</sub> × N<sub>p</sub></p>
+    <p>And for the secondary: E<sub>s</sub> = 4.44 × f × Φ<sub>m</sub> × N<sub>s</sub></p>
+    <p>Note that the EMF is proportional to the number of turns and the frequency.</p>
+
+    <h4>Worked Example 3</h4>
+    <p>A transformer operates at 50 Hz with a maximum core flux of 0.01 Wb. The primary has 200 turns. Find the induced primary EMF.</p>
+    <p><strong>Solution:</strong> E<sub>p</sub> = 4.44 × 50 × 0.01 × 200 = 4.44 × 50 × 2 = <strong>444 V</strong>.</p>
+
+    <h4>Worked Example 4</h4>
+    <p>For the transformer in Example 3, if the secondary has 50 turns, find the secondary EMF.</p>
+    <p><strong>Solution:</strong> E<sub>s</sub> = 4.44 × 50 × 0.01 × 50 = 4.44 × 50 × 0.5 = <strong>111 V</strong>.</p>
+
+    <h3>4. Current Ratio</h3>
+    <p>For an ideal transformer, power input equals power output:</p>
+    <p>V<sub>p</sub> × I<sub>p</sub> = V<sub>s</sub> × I<sub>s</sub></p>
+    <p>Therefore: <strong>I<sub>s</sub> / I<sub>p</sub> = N<sub>p</sub> / N<sub>s</sub></strong></p>
+    <p>So if voltage is stepped up, current is stepped down, and vice versa. The product V × I (power) remains the same (ignoring losses).</p>
+
+    <h4>Worked Example 5</h4>
+    <p>A transformer has a turns ratio of 10:1 (primary:secondary). The primary current is 2 A. Find the secondary current.</p>
+    <p><strong>Solution:</strong> I<sub>s</sub> = I<sub>p</sub> × (N<sub>p</sub> / N<sub>s</sub>) = 2 × (10 / 1) = <strong>20 A</strong>.</p>
+
+    <h3>5. Losses in a Transformer</h3>
+    <p>Real transformers are not 100% efficient. Energy is lost in two main ways:</p>
+    <ul>
+      <li><strong>Copper losses (I²R losses)</strong> — heat produced by current flowing through the resistance of the primary and secondary windings. Copper loss = I<sub>p</sub>²R<sub>p</sub> + I<sub>s</sub>²R<sub>s</sub> [citation:4].</li>
+      <li><strong>Core losses (iron losses)</strong> — losses in the magnetic core. These are of two types:
+        <ul>
+          <li><strong>Hysteresis loss</strong> — energy lost each time the magnetic field reverses in the core.</li>
+          <li><strong>Eddy current loss</strong> — circulating currents induced in the core by the changing flux [citation:4].</li>
+        </ul>
+      </li>
+    </ul>
+    <p>Core losses are approximately constant at all loads. Copper losses vary with the square of the load current.</p>
+
+    <h3>6. Efficiency of a Transformer</h3>
+    <p><strong>Efficiency = (Output power / Input power) × 100%</strong></p>
+    <p>Or, using losses:</p>
+    <p><strong>Efficiency = (Output power / (Output power + Copper loss + Core loss)) × 100%</strong></p>
+    <p>Output power = V<sub>s</sub> × I<sub>s</sub> × cos φ, where cos φ is the load power factor [citation:4].</p>
+
+    <h4>Worked Example 6</h4>
+    <p>A transformer delivers 10,000 W of output power. The copper loss is 200 W and the core loss is 100 W. Find the efficiency.</p>
+    <p><strong>Solution:</strong> Input power = 10,000 + 200 + 100 = 10,300 W. Efficiency = (10,000 / 10,300) × 100 = <strong>97.1%</strong>.</p>
+
+    <h4>Worked Example 7</h4>
+    <p>A 10 kVA transformer has a full-load copper loss of 100 W and a core loss of 70 W. The load power factor is 0.9. Find the efficiency at full load.</p>
+    <p><strong>Solution:</strong> Output power = 10,000 × 0.9 = 9,000 W. Input power = 9,000 + 100 + 70 = 9,170 W. Efficiency = (9,000 / 9,170) × 100 = <strong>98.2%</strong> [citation:4].</p>
+
+    <h3>7. Open-Circuit and Short-Circuit Tests</h3>
+    <p>These two tests are used to find the losses in a transformer without loading it fully.</p>
+    <ul>
+      <li><strong>Open-circuit test</strong> — the secondary is left open, and normal voltage is applied to the primary. The wattmeter reading gives the <strong>core loss</strong> (since current is small, copper loss is negligible).</li>
+      <li><strong>Short-circuit test</strong> — the secondary is short-circuited, and a small voltage is applied to the primary to circulate full-load current. The wattmeter reading gives the <strong>full-load copper loss</strong> [citation:8].</li>
+    </ul>
+
+    <h3>8. Maximum Efficiency</h3>
+    <p>A transformer reaches its maximum efficiency when the copper loss equals the core loss:</p>
+    <p><strong>Copper loss = Core loss</strong></p>
+    <p>Since copper loss varies with load current while core loss is roughly constant, maximum efficiency occurs at a particular load [citation:8].</p>
+
+    <h3>9. Types of Transformer</h3>
+    <ul>
+      <li><strong>Step-up transformer</strong> — increases voltage. Used at power stations to raise voltage for transmission.</li>
+      <li><strong>Step-down transformer</strong> — decreases voltage. Used in distribution to lower voltage for consumers.</li>
+      <li><strong>Isolation transformer</strong> — same voltage ratio, used for safety and noise isolation.</li>
+      <li><strong>Auto-transformer</strong> — has a single winding with a tapped connection. Used for voltage regulation and motor starters.</li>
+      <li><strong>Three-phase transformer</strong> — used in three-phase power systems.</li>
+    </ul>
+
+    <h3>Practice Questions</h3>
+    <ol>
+      <li>State the principle of operation of a transformer.</li>
+      <li>Why does a transformer not work on steady DC?</li>
+      <li>A transformer has 500 primary turns and 100 secondary turns. The primary voltage is 240 V. Find the secondary voltage. Is it step-up or step-down?</li>
+      <li>A transformer operates at 50 Hz with a maximum flux of 0.02 Wb. The primary has 100 turns. Find the induced primary EMF.</li>
+      <li>A transformer has a turns ratio of 5:1. The primary current is 4 A. Find the secondary current.</li>
+      <li>List the two main types of loss in a transformer.</li>
+      <li>A transformer delivers 5,000 W output. Copper loss is 150 W and core loss is 50 W. Find the efficiency.</li>
+      <li>State the condition for maximum efficiency in a transformer.</li>
+    </ol>
+
+    <h3>Answers to Practice Questions</h3>
+    <ol>
+      <li>Mutual electromagnetic induction.</li>
+      <li>DC produces a constant flux, and a constant flux does not induce an EMF in the secondary winding.</li>
+      <li>V<sub>s</sub> = 240 × (100 / 500) = 48 V. It is a step-down transformer.</li>
+      <li>E<sub>p</sub> = 4.44 × 50 × 0.02 × 100 = 444 V.</li>
+      <li>I<sub>s</sub> = 4 × (5 / 1) = 20 A.</li>
+      <li>Copper loss and core loss (iron loss).</li>
+      <li>Input = 5,000 + 150 + 50 = 5,200 W. Efficiency = (5,000 / 5,200) × 100 = 96.2%.</li>
+      <li>Copper loss equals core loss.</li>
+    </ol>
+
+    <h3>Recommended Textbooks</h3>
+    <ul>
+      <li><em>Electrical Technology</em> by E. Hughes (ND level)</li>
+      <li><em>Basic Electrical Engineering</em> by V. K. Mehta</li>
+      <li><em>Higher Electrical Engineering</em> by Shepherd, Morton and Spence</li>
+      <li><em>Electric Machinery</em> by A.E. Fitzgerald, Charles Kingsley Jr. and Stephen D. Umans</li>
+    </ul>
+
+    <nav class="lesson-nav">
+      <a href="week6-ac-theory.html">← Previous: Week 6 — Alternating Current Theory</a>
+      <span>Next: Week 8 — coming in the following stage</span>
+    </nav>
+  </main>
+
+  <footer>
+    <div>Umar Young Prof Online Polytechnic College</div>
+    <div class="motto">Knowledge. Innovation. Excellence.</div>
+    <div class="disclaimer">Free study-help platform. Not NBTE-accredited. We do not award certificates.</div>
+    <div>© 2026. All rights reserved.</div>
+  </footer>
+
+  <script type="module" src="../../js/auth-guard.js"></script>
+</body>
+</html>
